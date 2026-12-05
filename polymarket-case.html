@@ -4,8 +4,9 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Polymarket Binary Order-Book Depth &amp; Fee Worked Example — Arb Radar</title>
-  <meta name="description" content="Illustrative worked example showing how L2 order-book depth, VWAP slippage, and execution fees erase an apparent YES + NO < $1.00 binary market pricing gap at $500 and $2,000 sizes." />
+  <meta name="description" content="Illustrative worked example showing how L2 order-book depth, simulated VWAP slippage, and a 1% stress-test execution/fee assumption erase an apparent YES + NO &lt; $1.00 pricing gap at 500 paired shares and 2,000 paired shares." />
   <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://bang1217.github.io/arbradar-live/polymarket-case.html">
   <style>
     :root {
       --bg: #070b14;
@@ -239,11 +240,13 @@
       <p>
         Top-of-book (L1) scanners frequently flag binary markets where <strong>YES Best Ask + NO Best Ask &lt; $1.00</strong>.
         This <strong>Illustrative Worked Example</strong> walks through a realistic CLOB ask ladder to show how order-book depth
-        (VWAP slippage) and execution fees erase an apparent 2.00pp headline gap at <strong>$500</strong> and <strong>$2,000</strong> paired ticket sizes.
+        (Simulated VWAP slippage) and a <strong>1% stress-test execution/fee assumption, not Polymarket's official fee schedule</strong>,
+        erase an apparent 2.00pp headline gap at <strong>500 paired shares</strong> and <strong>2,000 paired shares</strong>.
       </p>
       <div class="callout">
         <strong>Note:</strong> All quotes and depth levels below are synthetic numbers constructed for an
         <strong>Illustrative Worked Example</strong>. They are not live market quotes, trade recommendations, or guaranteed returns.
+        The 1% fee column is strictly a <strong>1% stress-test execution/fee assumption, not Polymarket's official fee schedule</strong>.
       </div>
     </header>
 
@@ -254,14 +257,14 @@
         <div class="kpi-sub">YES Ask $0.540 + NO Ask $0.440 &rarr; apparent +$0.0200 (+2.04% pre-fee)</div>
       </div>
       <div class="kpi">
-        <div class="kpi-lbl">$500 Paired Size (After Depth + 1% Fee)</div>
+        <div class="kpi-lbl">500 paired shares (Depth + 1% Stress Test)</div>
         <div class="kpi-val amber">-$1.57 (-0.31%)</div>
-        <div class="kpi-sub">Pre-fee VWAP climbs to $0.9932 (+$3.40), then 1% fee ($4.97) flips P&amp;L negative</div>
+        <div class="kpi-sub">Pre-fee Simulated VWAP climbs to $0.9932 (+$3.40), then 1% stress-test fee ($4.97) flips P&amp;L negative</div>
       </div>
       <div class="kpi">
-        <div class="kpi-lbl">$2,000 Paired Size (After Depth + 1% Fee)</div>
+        <div class="kpi-lbl">2,000 paired shares (Depth + 1% Stress Test)</div>
         <div class="kpi-val red">-$81.41 (-3.91%)</div>
-        <div class="kpi-sub">Walking L1–L4 pushes combined VWAP to $1.0304 (-$60.80 before fees alone)</div>
+        <div class="kpi-sub">Walking L1&ndash;L4 pushes combined Simulated VWAP to $1.0304 (-$60.80 before fees alone)</div>
       </div>
     </section>
 
@@ -320,27 +323,27 @@
 
     <section class="panel">
       <div class="panel-head">
-        <div class="panel-title">Step 2: Realized VWAP, Slippage &amp; Fee Impact by Ticket Size</div>
-        <div class="panel-note">Illustrative 1.0% execution/taker friction models fee-enabled markets &amp; crossing friction</div>
+        <div class="panel-title">Step 2: Simulated VWAP, Slippage &amp; Stress-Test Fee Impact by Share Size</div>
+        <div class="panel-note">1% stress-test execution/fee assumption, not Polymarket's official fee schedule</div>
       </div>
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
               <th>Execution Scenario</th>
-              <th class="num">YES VWAP</th>
-              <th class="num">NO VWAP</th>
-              <th class="num">Combined VWAP</th>
+              <th class="num">YES Simulated VWAP</th>
+              <th class="num">NO Simulated VWAP</th>
+              <th class="num">Combined Simulated VWAP</th>
               <th class="num">Pre-Fee Cost</th>
               <th class="num">Slippage vs L1</th>
               <th class="num">Pre-Fee P&amp;L</th>
-              <th class="num">Est. 1% Fee</th>
-              <th class="num">Net P&amp;L (After Fee)</th>
+              <th class="num">1% Stress-Test Fee</th>
+              <th class="num">Net P&amp;L (Stress Test)</th>
             </tr>
           </thead>
           <tbody>
             <tr>
-              <td><strong>L1 Headline</strong> (200 pairs max)</td>
+              <td><strong>L1 Headline</strong> (200 paired shares max)</td>
               <td class="num">$0.5400</td>
               <td class="num">$0.4400</td>
               <td class="num green">$0.9800</td>
@@ -351,7 +354,7 @@
               <td class="num green">+$2.04 (+1.03%)</td>
             </tr>
             <tr>
-              <td><strong>$500 Ticket</strong> (500 pairs, L1–L2)</td>
+              <td><strong>500 paired shares</strong> (L1&ndash;L2 depth)</td>
               <td class="num">$0.5460</td>
               <td class="num">$0.4472</td>
               <td class="num amber">$0.9932</td>
@@ -362,7 +365,7 @@
               <td class="num red">-$1.57 (-0.31%)</td>
             </tr>
             <tr>
-              <td><strong>$2,000 Ticket</strong> (2,000 pairs, L1–L4)</td>
+              <td><strong>2,000 paired shares</strong> (L1&ndash;L4 depth)</td>
               <td class="num">$0.5643</td>
               <td class="num">$0.4661</td>
               <td class="num red">$1.0304</td>
@@ -383,24 +386,24 @@
       </div>
       <div class="notes-box">
         <ul>
-          <li><strong>Thin L1 quotes exaggerate edge:</strong> In the $500 case above, L1 only holds 200 shares per side. Filling the remaining 300 shares at L2 burns $6.60 (66% of the $10.00 headline gap) before fees are even counted.</li>
-          <li><strong>Fee schedules &amp; execution costs matter:</strong> Standard maker fills on Polymarket can carry 0% fee, but crossing the spread on fee-enabled markets (or accounting for taker fees, relayer/gas overhead, and adverse selection) immediately turns a thin +0.68% pre-fee gap negative (-0.31%).</li>
+          <li><strong>Thin L1 quotes exaggerate edge:</strong> In the 500 paired shares case above, L1 only holds 200 shares per side. Filling the remaining 300 paired shares at L2 burns $6.60 (66% of the $10.00 headline gap) before any execution fee assumption is applied.</li>
+          <li><strong>Stress-test fee assumption vs. official fees:</strong> Standard maker fills on Polymarket can carry 0% fee, and official fee schedules vary by market type. The table above applies a <strong>1% stress-test execution/fee assumption, not Polymarket's official fee schedule</strong>, to illustrate how crossing friction, relayer/gas overhead, and adverse selection can turn a thin +0.68% pre-fee gap negative (-0.31%).</li>
           <li><strong>Non-atomic leg risk:</strong> Buying YES and NO are separate CLOB orders. If one leg fills at L1 while a bot pulls the opposite book, you are left holding directional binary exposure rather than a locked $1.00 payoff.</li>
-          <li><strong>Capital lockup &amp; tail markets:</strong> Locking USDC until resolution carries opportunity cost, and near-settled contracts (&gt;= $0.95 or &lt;= $0.05) rarely justify execution risk. Arb Radar filters out tail-end 5m spikes (&gt;= 0.95 / &lt;= 0.05) and reports Polymarket 5m moves strictly as repricing telemetry — never as "yield".</li>
+          <li><strong>Capital lockup &amp; tail markets:</strong> Locking USDC until resolution carries opportunity cost, and near-settled contracts (&gt;= $0.95 or &lt;= $0.05) rarely justify execution risk. Arb Radar filters out tail-end 5m spikes (&gt;= 0.95 / &lt;= 0.05) and reports Polymarket 5m moves strictly as repricing telemetry &mdash; never as "yield".</li>
         </ul>
       </div>
     </section>
 
     <section class="cta-panel">
-      <h2>Explore Arb Radar (Read-Only Delayed Feed)</h2>
+      <h2>Explore Arb Radar (15&ndash;45m Delayed Public Snapshots)</h2>
       <p>
-        Arb Radar scans perpetual funding spreads across Hyperliquid, Bybit, Bitget, BloFin, and BingX alongside Polymarket CLOB orderbook telemetry approximately every 15 seconds. Public web and Telegram feeds are delayed by at least 15 minutes.
+        Arb Radar scans perpetual funding spreads across Hyperliquid, Bybit, Bitget, BloFin, and BingX alongside Polymarket CLOB orderbook telemetry approximately every 15 seconds. Public web and Telegram feeds publish 15&ndash;45 min delayed snapshots; VIP alerts have no added publication delay, subject to alert rate limits.
       </p>
       <div class="cta-row">
-        <a class="btn btn-main" href="https://bang1217.github.io/arbradar-live/?utm_source=reddit&amp;utm_campaign=tool_thread" target="_blank" rel="noopener noreferrer">
+        <a class="btn btn-main" href="https://bang1217.github.io/arbradar-live/" target="_blank" rel="noopener noreferrer">
           📊 Open Main Arb Radar Dashboard
         </a>
-        <a class="btn btn-tg" href="https://t.me/ArbRadarLive?utm_source=reddit&amp;utm_campaign=tool_thread" target="_blank" rel="noopener noreferrer">
+        <a class="btn btn-tg" data-tg-invite="free" href="https://t.me/ArbRadarLive" target="_blank" rel="noopener noreferrer">
           📡 Free Delayed Alerts (@ArbRadarLive)
         </a>
       </div>
@@ -410,5 +413,18 @@
       Arb Radar &copy; 2026 &middot; Illustrative Worked Example for informational and educational purposes only. Not financial advice.
     </footer>
   </div>
+  <script>
+    (function () {
+      try {
+        var params = new URLSearchParams(window.location.search);
+        if ((params.get("src") || "").toLowerCase() === "reddit") {
+          var redditInvite = "https://t.me/+MDLjFynya7FiMDNl";
+          document.querySelectorAll('a[data-tg-invite="free"]').forEach(function (el) {
+            el.href = redditInvite;
+          });
+        }
+      } catch (e) {}
+    })();
+  </script>
 </body>
 </html>
