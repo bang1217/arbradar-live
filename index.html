@@ -3,19 +3,19 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Arb Radar — Free Crypto Funding Rate &amp; Polymarket Arbitrage Scanner</title>
-  <meta name="description" content="Free Crypto Funding Rate &amp; Polymarket Arbitrage Scanner. Track live delta-neutral perpetual funding rate spreads across Hyperliquid, Bybit, Bitget, BloFin, and BingX ($2M+ 24h liquidity filter) plus Polymarket orderbook mispricings with 8h net yield and breakeven estimates." />
+  <title>Arb Radar — Free Crypto Funding Rate &amp; Polymarket Arbitrage Scanner (Delayed Snapshots)</title>
+  <meta name="description" content="Free Crypto Funding Rate &amp; Polymarket Arbitrage Scanner. 15–45 min delayed public snapshots of delta-neutral perpetual funding spreads across Hyperliquid, Bybit, Bitget, BloFin, and BingX ($2M+ 24h liquidity filter) plus Polymarket CLOB repricing telemetry; VIP alerts have no added publication delay, subject to alert rate limits." />
   <meta name="keywords" content="Free Crypto Funding Rate Arbitrage Scanner, Polymarket Arbitrage Scanner, Delta Neutral Funding Rate, Hyperliquid Bybit Bitget BloFin BingX Funding Arb, Crypto Perp Spread Scanner, Funding Rate Calculator" />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://bang1217.github.io/arbradar-live/" />
   <link rel="alternate" type="application/rss+xml" title="Arb Radar Delayed Funding &amp; Arbitrage RSS Feed" href="https://bang1217.github.io/arbradar-live/funding.xml" />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Arb Radar — Free Crypto Funding Rate &amp; Polymarket Arbitrage Scanner" />
-  <meta property="og:description" content="Free Crypto Funding Rate &amp; Polymarket Arbitrage Scanner. Track live delta-neutral perpetual funding rate spreads across Hyperliquid, Bybit, Bitget, BloFin, and BingX ($2M+ 24h liquidity filter) plus Polymarket orderbook mispricings with 8h net yield and breakeven estimates." />
+  <meta property="og:title" content="Arb Radar — Free Crypto Funding Rate &amp; Polymarket Arbitrage Scanner (Delayed Snapshots)" />
+  <meta property="og:description" content="Free Crypto Funding Rate &amp; Polymarket Arbitrage Scanner. 15–45 min delayed public snapshots of delta-neutral perpetual funding spreads across Hyperliquid, Bybit, Bitget, BloFin, and BingX ($2M+ 24h liquidity filter) plus Polymarket CLOB repricing telemetry; VIP alerts have no added publication delay, subject to alert rate limits." />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Arb Radar — Free Crypto Funding Rate &amp; Polymarket Arbitrage Scanner" />
-  <meta name="twitter:description" content="Free Crypto Funding Rate &amp; Polymarket Arbitrage Scanner. Track live delta-neutral perpetual funding rate spreads across Hyperliquid, Bybit, Bitget, BloFin, and BingX ($2M+ 24h liquidity filter) plus Polymarket orderbook mispricings with 8h net yield and breakeven estimates." />
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Arb Radar — Free Crypto Funding Rate & Polymarket Arbitrage Scanner", "applicationCategory": "FinanceApplication", "operatingSystem": "Web", "description": "Free Crypto Funding Rate & Polymarket Arbitrage Scanner. Track live delta-neutral perpetual funding rate spreads across Hyperliquid, Bybit, Bitget, BloFin, and BingX ($2M+ 24h liquidity filter) plus Polymarket orderbook mispricings with 8h net yield and breakeven estimates.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+  <meta name="twitter:title" content="Arb Radar — Free Crypto Funding Rate &amp; Polymarket Arbitrage Scanner (Delayed Snapshots)" />
+  <meta name="twitter:description" content="Free Crypto Funding Rate &amp; Polymarket Arbitrage Scanner. 15–45 min delayed public snapshots of delta-neutral perpetual funding spreads across Hyperliquid, Bybit, Bitget, BloFin, and BingX ($2M+ 24h liquidity filter) plus Polymarket CLOB repricing telemetry; VIP alerts have no added publication delay, subject to alert rate limits." />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Arb Radar — Free Crypto Funding Rate & Polymarket Arbitrage Scanner", "applicationCategory": "FinanceApplication", "operatingSystem": "Web", "description": "Free Crypto Funding Rate & Polymarket Arbitrage Scanner. 15–45 min delayed public snapshots of delta-neutral perpetual funding spreads across Hyperliquid, Bybit, Bitget, BloFin, and BingX ($2M+ 24h liquidity filter) plus Polymarket CLOB repricing telemetry; VIP alerts have no added publication delay, subject to alert rate limits.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
   <style>
     :root {
       --bg: #070b14;
@@ -352,6 +352,11 @@
       padding: 2px 8px;
       border-radius: 6px;
     }
+    .historical-pill {
+      color: #cbd5e1;
+      background: rgba(148, 163, 184, 0.14);
+      border: 1px solid rgba(148, 163, 184, 0.38);
+    }
     .empty-state {
       text-align: center;
       padding: 36px 20px;
@@ -388,14 +393,14 @@
   <div class="container">
     <header class="hero">
       <div class="top-pill-row">
-        <span class="live-pill"><span class="live-dot"></span> Auto-Updated Every 10 Min &middot; 15m Delayed Feed</span>
-        <span class="updated-tag">Last Sync: 2026-12-05 13:28 UTC</span>
+        <span class="live-pill"><span class="live-dot"></span> Auto-Updated Every 10 Min &middot; 15&ndash;45m Delayed Public Snapshots</span>
+        <span class="updated-tag">Last Sync: 2026-12-05 13:30 UTC</span>
       </div>
       <h1>Free Crypto Funding Rate &amp; Polymarket Arbitrage Scanner</h1>
       <p class="hero-sub">
-        Institutional-grade delta-neutral perpetual funding arbitrage &amp; Polymarket orderbook mispricing feed.
+        15&ndash;45 min delayed public snapshots of perpetual funding spreads &amp; Polymarket orderbook repricing telemetry.
         Strictly filtered for <strong>$2,000,000+ minimum 24h liquidity</strong> and zero-rate feed anomaly rejection across
-        Hyperliquid, Bybit, Bitget, BloFin, BingX, and Polymarket CLOB.
+        Hyperliquid, Bybit, Bitget, BloFin, BingX, and Polymarket CLOB. VIP alerts have no added publication delay, subject to alert rate limits.
       </p>
       
       <div class="cta-row">
@@ -416,13 +421,13 @@
         </a>
       </div>
       <div class="partner-disclosure">
-        Disclosure: BloFin, BingX, and Bitget buttons are Partner links (referral commission may apply at no extra cost to you).
+        Disclosure: BloFin, BingX, and Bitget buttons are Partner links. Arb Radar may earn a commission if you sign up or trade through these links.
       </div>
     </header>
 
     <section class="kpi-grid">
       <div class="kpi-card">
-        <div class="kpi-label">Active Top Signals</div>
+        <div class="kpi-label">Delayed Signal Snapshots</div>
         <div class="kpi-val">10</div>
       </div>
       <div class="kpi-card">
@@ -441,7 +446,7 @@
 
     <section class="panel">
       <div class="panel-head">
-        <div class="panel-title">Top 10 Delayed Signals (15-Min Minimum Publication Delay)</div>
+        <div class="panel-title">Delayed Signal Snapshots (10 Entries &middot; 15&ndash;45m Fresh Window, &gt;45m Marked Historical)</div>
         <div class="panel-note">Zero-rate glitches &amp; Polymarket tail-end markets (&gt;=0.95 / &lt;=0.05) filtered &middot; <a class="case-link" href="polymarket-case.html">Polymarket Depth &amp; Fee Case Study &rarr;</a></div>
       </div>
       <div class="table-wrap">
@@ -452,7 +457,7 @@
               <th>Asset / Execution Legs</th>
               <th>Strategy</th>
               <th>Headline Metric</th>
-              <th>Est. 8h Net Yield / L1 Telemetry</th>
+              <th>Carry / L1 Telemetry</th>
               <th>24h Volume / Liq</th>
               <th>Actual Delay &amp; Snapshot UTC</th>
             </tr>
@@ -473,7 +478,7 @@
               </td>
               <td class="liq-cell">$7.34M</td>
               <td>
-                <div class="delay-pill">Delayed 1h 28m</div>
+                <div class="delay-pill historical-pill">Historical (1h 30m old)</div>
                 <div class="sub-meta">Snapshot: 2026-12-05 12:00:30 UTC</div>
               </td>
             </tr>
@@ -486,12 +491,12 @@
               <td><span class="badge badge-extreme">Extreme Perp Funding</span></td>
               <td class="metric-cell">-5880.1% APR</td>
               <td>
-                <div class="yield-main">+5.370% / 8h</div>
-                <div class="sub-meta">Breakeven: ~1 cycle (0.10% fee)</div>
+                <div class="yield-main">-0.6712% / 1h</div>
+                <div class="sub-meta">Signed period rate (BYBIT 1h)</div>
               </td>
               <td class="liq-cell">$6.58M</td>
               <td>
-                <div class="delay-pill">Delayed 6h 26m</div>
+                <div class="delay-pill historical-pill">Historical (6h 28m old)</div>
                 <div class="sub-meta">Snapshot: 2026-12-05 07:02:42 UTC</div>
               </td>
             </tr>
@@ -509,7 +514,7 @@
               </td>
               <td class="liq-cell">$4.23M</td>
               <td>
-                <div class="delay-pill">Delayed 8h 28m</div>
+                <div class="delay-pill historical-pill">Historical (8h 30m old)</div>
                 <div class="sub-meta">Snapshot: 2026-12-05 05:00:25 UTC</div>
               </td>
             </tr>
@@ -527,7 +532,7 @@
               </td>
               <td class="liq-cell">$159.79M</td>
               <td>
-                <div class="delay-pill">Delayed 9h 16m</div>
+                <div class="delay-pill historical-pill">Historical (9h 17m old)</div>
                 <div class="sub-meta">Snapshot: 2026-12-05 04:13:12 UTC</div>
               </td>
             </tr>
@@ -540,12 +545,12 @@
               <td><span class="badge badge-extreme">Extreme Perp Funding</span></td>
               <td class="metric-cell">-2065.5% APR</td>
               <td>
-                <div class="yield-main">+1.886% / 8h</div>
-                <div class="sub-meta">Breakeven: ~1 cycle (0.10% fee)</div>
+                <div class="yield-main">-0.2358% / 1h</div>
+                <div class="sub-meta">Signed period rate (BYBIT 1h)</div>
               </td>
               <td class="liq-cell">$7.11M</td>
               <td>
-                <div class="delay-pill">Delayed 3h 31m</div>
+                <div class="delay-pill historical-pill">Historical (3h 33m old)</div>
                 <div class="sub-meta">Snapshot: 2026-12-05 09:57:30 UTC</div>
               </td>
             </tr>
@@ -563,7 +568,7 @@
               </td>
               <td class="liq-cell">$641.6K</td>
               <td>
-                <div class="delay-pill">Delayed 22m</div>
+                <div class="delay-pill">Delayed 23m</div>
                 <div class="sub-meta">Snapshot: 2026-12-05 13:07:23 UTC</div>
               </td>
             </tr>
@@ -576,12 +581,12 @@
               <td><span class="badge badge-extreme">Extreme Perp Funding</span></td>
               <td class="metric-cell">+1172.1% APR</td>
               <td>
-                <div class="yield-main">+1.070% / 8h</div>
-                <div class="sub-meta">Breakeven: ~1 cycle (0.10% fee)</div>
+                <div class="yield-main">+0.1338% / 1h</div>
+                <div class="sub-meta">Signed period rate (BINGX 1h)</div>
               </td>
               <td class="liq-cell">$2.66M</td>
               <td>
-                <div class="delay-pill">Delayed 5h 47m</div>
+                <div class="delay-pill historical-pill">Historical (5h 48m old)</div>
                 <div class="sub-meta">Snapshot: 2026-12-05 07:42:19 UTC</div>
               </td>
             </tr>
@@ -599,7 +604,7 @@
               </td>
               <td class="liq-cell">$5.66M</td>
               <td>
-                <div class="delay-pill">Delayed 11h 15m</div>
+                <div class="delay-pill historical-pill">Historical (11h 17m old)</div>
                 <div class="sub-meta">Snapshot: 2026-12-05 02:13:50 UTC</div>
               </td>
             </tr>
@@ -617,7 +622,7 @@
               </td>
               <td class="liq-cell">$88.76M</td>
               <td>
-                <div class="delay-pill">Delayed 11h 4m</div>
+                <div class="delay-pill historical-pill">Historical (11h 6m old)</div>
                 <div class="sub-meta">Snapshot: 2026-12-05 02:24:47 UTC</div>
               </td>
             </tr>
@@ -635,7 +640,7 @@
               </td>
               <td class="liq-cell">$63.95M</td>
               <td>
-                <div class="delay-pill">Delayed 11h 4m</div>
+                <div class="delay-pill historical-pill">Historical (11h 6m old)</div>
                 <div class="sub-meta">Snapshot: 2026-12-05 02:24:47 UTC</div>
               </td>
             </tr>
@@ -646,22 +651,22 @@
 
     <section class="panel">
       <div class="panel-head">
-        <div class="panel-title">Live Funding Pages, Exchange Comparisons &amp; Tools</div>
+        <div class="panel-title">Cross-Venue Funding Pages, Exchange Comparisons &amp; Tools</div>
         <div class="panel-note">Auto-refreshed every 10 minutes &middot; Query any coin via <a class="case-link" href="https://t.me/ArbRadarQuery_bot" target="_blank" rel="noopener noreferrer">@ArbRadarQuery_bot</a></div>
       </div>
       <div style="padding: 18px 20px;">
         <div class="seo-nav">
           <a class="seo-nav-card" href="funding/btc/">
             <div class="seo-nav-title">BTC/USDT Funding Rates &rarr;</div>
-            <div class="seo-nav-desc">Live Bitcoin perp funding comparison across 5 venues</div>
+            <div class="seo-nav-desc">Periodic Bitcoin perp funding snapshot across 5 venues</div>
           </a>
           <a class="seo-nav-card" href="funding/eth/">
             <div class="seo-nav-title">ETH/USDT Funding Rates &rarr;</div>
-            <div class="seo-nav-desc">Live Ethereum perp carry spreads &amp; 4-fill fee math</div>
+            <div class="seo-nav-desc">Periodic Ethereum perp carry spreads &amp; 4-fill fee math</div>
           </a>
           <a class="seo-nav-card" href="funding/sol/">
             <div class="seo-nav-title">SOL/USDT Funding Rates &rarr;</div>
-            <div class="seo-nav-desc">Live Solana cross-exchange funding &amp; L1 quotes</div>
+            <div class="seo-nav-desc">Periodic Solana cross-exchange funding &amp; L1 quotes</div>
           </a>
           <a class="seo-nav-card" href="compare/bitget-vs-bybit/">
             <div class="seo-nav-title">Bitget vs Bybit Spreads &rarr;</div>
@@ -669,11 +674,11 @@
           </a>
           <a class="seo-nav-card" href="compare/blofin-vs-bybit/">
             <div class="seo-nav-title">BloFin vs Bybit Spreads &rarr;</div>
-            <div class="seo-nav-desc">Live BloFin vs Bybit carry spreads &amp; depth filter</div>
+            <div class="seo-nav-desc">Periodic BloFin vs Bybit carry spreads &amp; depth filter</div>
           </a>
           <a class="seo-nav-card" href="tools/funding-fee-calculator/">
             <div class="seo-nav-title">Funding Fee Calculator &rarr;</div>
-            <div class="seo-nav-desc">Interactive 4-fill taker cost &amp; settlement simulator</div>
+            <div class="seo-nav-desc">Interactive 4-fill taker cost &amp; APR breakeven estimator</div>
           </a>
           <a class="seo-nav-card" href="polymarket-case.html">
             <div class="seo-nav-title">Polymarket Depth Case Study &rarr;</div>
@@ -681,7 +686,7 @@
           </a>
           <a class="seo-nav-card" href="funding.xml">
             <div class="seo-nav-title">RSS 2.0 Delayed Feed (XML) &rarr;</div>
-            <div class="seo-nav-desc">Subscribe to the latest 30 public delayed signals</div>
+            <div class="seo-nav-desc">Subscribe to the latest 30 public delayed snapshots</div>
           </a>
         </div>
       </div>
@@ -690,7 +695,7 @@
     <section class="bottom-cta">
       <h2>Stop Trading 15-Minute Old Spreads — Upgrade to VIP Alerts</h2>
       <p>
-        VIP alerts have no added publication delay. Markets are scanned approximately every 15 seconds.
+        VIP alerts have no added publication delay. Markets are scanned approximately every 15 seconds. Delivery is subject to alert rate limits.
         VIP members receive full L1 orderbook bid/ask quotes, exact entry basis, and direct venue links as soon as a $2M+ liquidity spread is detected.
       </p>
       
@@ -712,7 +717,7 @@
         </a>
       </div>
       <div class="partner-disclosure">
-        Disclosure: BloFin, BingX, and Bitget buttons are Partner links (referral commission may apply at no extra cost to you).
+        Disclosure: BloFin, BingX, and Bitget buttons are Partner links. Arb Radar may earn a commission if you sign up or trade through these links.
       </div>
     </section>
 
