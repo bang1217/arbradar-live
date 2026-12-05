@@ -4,3 +4,15 @@
 !.nojekyll
 !index.html
 !polymarket-case.html
+!funding.xml
+!sitemap.xml
+!robots.txt
+!funding/
+!funding/*/
+!funding/*/index.html
+!compare/
+!compare/*/
+!compare/*/index.html
+!tools/
+!tools/*/
+!tools/*/index.html
