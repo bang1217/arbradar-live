@@ -1,0 +1,5 @@
+﻿# Strict allowlist: only publish static GitHub Pages files
+*
+!.gitignore
+!.nojekyll
+!index.html

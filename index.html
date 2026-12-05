@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arb Radar — Free Crypto Funding Rate &amp; Polymarket Arbitrage Scanner</title>
+  <meta name="description" content="Free Crypto Funding Rate &amp; Polymarket Arbitrage Scanner. Track live delta-neutral perpetual funding rate spreads across Hyperliquid, Bybit, and Bitget ($2M+ 24h liquidity filter) plus Polymarket orderbook mispricings with 8h net yield and breakeven estimates." />
+  <meta name="keywords" content="Free Crypto Funding Rate Arbitrage Scanner, Polymarket Arbitrage Scanner, Delta Neutral Funding Rate, Hyperliquid Bybit Bitget Funding Arb, Crypto Perp Spread Scanner, Funding Rate Calculator" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Arb Radar — Free Crypto Funding Rate &amp; Polymarket Arbitrage Scanner" />
+  <meta property="og:description" content="Free Crypto Funding Rate &amp; Polymarket Arbitrage Scanner. Track live delta-neutral perpetual funding rate spreads across Hyperliquid, Bybit, and Bitget ($2M+ 24h liquidity filter) plus Polymarket orderbook mispricings with 8h net yield and breakeven estimates." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Arb Radar — Free Crypto Funding Rate &amp; Polymarket Arbitrage Scanner" />
+  <meta name="twitter:description" content="Free Crypto Funding Rate &amp; Polymarket Arbitrage Scanner. Track live delta-neutral perpetual funding rate spreads across Hyperliquid, Bybit, and Bitget ($2M+ 24h liquidity filter) plus Polymarket orderbook mispricings with 8h net yield and breakeven estimates." />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Arb Radar — Free Crypto Funding Rate & Polymarket Arbitrage Scanner", "applicationCategory": "FinanceApplication", "operatingSystem": "Web", "description": "Free Crypto Funding Rate & Polymarket Arbitrage Scanner. Track live delta-neutral perpetual funding rate spreads across Hyperliquid, Bybit, and Bitget ($2M+ 24h liquidity filter) plus Polymarket orderbook mispricings with 8h net yield and breakeven estimates.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+  <style>
+    :root {
+      --bg: #070b14;
+      --bg-card: #0e1628;
+      --bg-card-hover: #131f38;
+      --border: #1e2d4d;
+      --text: #e6eefc;
+      --muted: #8fa3c8;
+      --accent: #00e5a0;
+      --accent-2: #38bdf8;
+      --gold: #f59e0b;
+      --purple: #a78bfa;
+      --danger: #f87171;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background: radial-gradient(circle at 15% 0%, #10203d 0%, var(--bg) 45%, #050810 100%);
+      color: var(--text);
+      line-height: 1.55;
+      min-height: 100vh;
+    }
+    .container {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 28px 20px 64px;
+    }
+    header.hero {
+      background: linear-gradient(145deg, rgba(16, 28, 52, 0.92), rgba(10, 17, 32, 0.96));
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 32px 28px;
+      margin-bottom: 24px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+    }
+    .top-pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+    .live-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(0, 229, 160, 0.12);
+      color: var(--accent);
+      border: 1px solid rgba(0, 229, 160, 0.35);
+      border-radius: 999px;
+      padding: 5px 14px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+    .live-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 10px var(--accent);
+    }
+    .updated-tag {
+      color: var(--muted);
+      font-size: 13px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+    h1 {
+      font-size: clamp(26px, 4vw, 40px);
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      margin-bottom: 12px;
+      background: linear-gradient(90deg, #ffffff 0%, #bae6fd 55%, #6ee7b7 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .hero-sub {
+      color: var(--muted);
+      font-size: 15px;
+      max-width: 820px;
+      margin-bottom: 22px;
+    }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 20px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 14px;
+      text-decoration: none;
+      transition: transform 0.14s ease, box-shadow 0.14s ease, opacity 0.14s ease;
+    }
+    .btn:hover {
+      transform: translateY(-1px);
+      opacity: 0.96;
+    }
+    .btn-primary {
+      background: linear-gradient(135deg, #f59e0b, #fbbf24);
+      color: #0b0f1a;
+      box-shadow: 0 8px 24px rgba(245, 158, 11, 0.28);
+    }
+    .btn-secondary {
+      background: rgba(56, 189, 248, 0.14);
+      color: #7dd3fc;
+      border: 1px solid rgba(56, 189, 248, 0.45);
+    }
+    .btn-bitget {
+      background: linear-gradient(135deg, #00e5a0, #10b981);
+      color: #051310;
+      box-shadow: 0 8px 24px rgba(0, 229, 160, 0.24);
+    }
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+    .kpi-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px 20px;
+    }
+    .kpi-label {
+      color: var(--muted);
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      margin-bottom: 6px;
+    }
+    .kpi-val {
+      font-size: 24px;
+      font-weight: 800;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      color: #ffffff;
+    }
+    .kpi-val.green { color: var(--accent); }
+    .kpi-val.cyan { color: var(--accent-2); }
+    .panel {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+      margin-bottom: 28px;
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.35);
+    }
+    .panel-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 18px 22px;
+      border-bottom: 1px solid var(--border);
+      background: rgba(15, 25, 45, 0.85);
+    }
+    .panel-title {
+      font-size: 17px;
+      font-weight: 700;
+      color: #f8fafc;
+    }
+    .panel-note {
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .table-wrap {
+      overflow-x: auto;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 820px;
+    }
+    th {
+      text-align: left;
+      padding: 13px 16px;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--muted);
+      border-bottom: 1px solid var(--border);
+      background: rgba(9, 15, 28, 0.7);
+    }
+    td {
+      padding: 15px 16px;
+      border-bottom: 1px solid rgba(30, 45, 77, 0.55);
+      vertical-align: middle;
+      font-size: 14px;
+    }
+    tbody tr:hover {
+      background: var(--bg-card-hover);
+    }
+    .rank-cell {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-weight: 700;
+      color: var(--muted);
+      width: 48px;
+    }
+    .asset-name {
+      font-weight: 700;
+      color: #ffffff;
+      font-size: 15px;
+    }
+    .sub-meta {
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+    .metric-cell {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-weight: 800;
+      font-size: 15px;
+      color: var(--accent);
+    }
+    .yield-main {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-weight: 700;
+      color: #bae6fd;
+    }
+    .liq-cell {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-weight: 600;
+      color: #e2e8f0;
+    }
+    .badge {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+    .badge-funding {
+      background: rgba(0, 229, 160, 0.12);
+      color: #34d399;
+      border: 1px solid rgba(52, 211, 153, 0.35);
+    }
+    .badge-spread {
+      background: rgba(56, 189, 248, 0.14);
+      color: #7dd3fc;
+      border: 1px solid rgba(56, 189, 248, 0.35);
+    }
+    .badge-poly {
+      background: rgba(167, 139, 250, 0.14);
+      color: #c4b5fd;
+      border: 1px solid rgba(167, 139, 250, 0.35);
+    }
+    .badge-extreme {
+      background: rgba(245, 158, 11, 0.14);
+      color: #fbbf24;
+      border: 1px solid rgba(245, 158, 11, 0.35);
+    }
+    .delay-pill {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      color: #fbbf24;
+      background: rgba(245, 158, 11, 0.12);
+      border: 1px solid rgba(245, 158, 11, 0.3);
+      padding: 2px 8px;
+      border-radius: 6px;
+    }
+    .empty-state {
+      text-align: center;
+      padding: 36px 20px;
+      color: var(--muted);
+    }
+    .bottom-cta {
+      background: linear-gradient(135deg, rgba(17, 32, 62, 0.95), rgba(8, 22, 34, 0.95));
+      border: 1px solid rgba(0, 229, 160, 0.3);
+      border-radius: 16px;
+      padding: 28px 26px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+    .bottom-cta h2 {
+      font-size: 22px;
+      color: #ffffff;
+    }
+    .bottom-cta p {
+      color: var(--muted);
+      font-size: 14px;
+      max-width: 760px;
+    }
+    footer {
+      color: var(--muted);
+      font-size: 12px;
+      text-align: center;
+      padding-top: 8px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <div class="top-pill-row">
+        <span class="live-pill"><span class="live-dot"></span> Auto-Updated Every 10 Min &middot; 15m Delayed Feed</span>
+        <span class="updated-tag">Last Sync: 2026-12-05 03:11 UTC</span>
+      </div>
+      <h1>Free Crypto Funding Rate &amp; Polymarket Arbitrage Scanner</h1>
+      <p class="hero-sub">
+        Institutional-grade delta-neutral perpetual funding arbitrage &amp; Polymarket orderbook mispricing feed.
+        Strictly filtered for <strong>$2,000,000+ minimum 24h liquidity</strong> and zero-rate feed anomaly rejection across
+        Hyperliquid, Bybit, Bitget, and Polymarket CLOB.
+      </p>
+      
+      <div class="cta-row">
+        <a class="btn btn-secondary" href="https://t.me/ArbRadarLive" target="_blank" rel="noopener noreferrer">
+          📡 Join Free Delayed Alerts
+        </a>
+        <a class="btn btn-primary" href="https://t.me/BangArbRadar2026_bot?start=vip" target="_blank" rel="noopener noreferrer">
+          ⚡ Get 0-Delay VIP
+        </a>
+        <a class="btn btn-bitget" href="https://share.glassgs.com/u/7D06GSBP?clacCode=HELRJ0W0" target="_blank" rel="noopener noreferrer">
+          🟢 Trade on Bitget
+        </a>
+      </div>
+    </header>
+
+    <section class="kpi-grid">
+      <div class="kpi-card">
+        <div class="kpi-label">Active Top Signals</div>
+        <div class="kpi-val">10</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Peak Valid Carry APR</div>
+        <div class="kpi-val green">+2547.8%</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Min 24h Liquidity Gate</div>
+        <div class="kpi-val cyan">$2.00M+</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Fee Breakeven Model</div>
+        <div class="kpi-val">0.10% Taker</div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head">
+        <div class="panel-title">Top 10 Highest-Yield Valid Signals (15-Min Delayed)</div>
+        <div class="panel-note">Zero-rate glitches removed &middot; Est. 8h Net Yield assumes 0.10% bilateral taker fee</div>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Asset / Execution Legs</th>
+              <th>Strategy</th>
+              <th>Gross Yield / Edge</th>
+              <th>Est. 8h Net Yield &amp; Breakeven</th>
+              <th>Min 24h Liquidity</th>
+              <th>Feed Latency</th>
+            </tr>
+          </thead>
+          <tbody>
+            
+            <tr>
+              <td class="rank-cell">#1</td>
+              <td>
+                <div class="asset-name">$EUL / USDT</div>
+                <div class="sub-meta">BYBIT Perp</div>
+              </td>
+              <td><span class="badge badge-extreme">Extreme Perp Funding</span></td>
+              <td class="metric-cell">-2547.8% APR</td>
+              <td>
+                <div class="yield-main">+2.327% / 8h</div>
+                <div class="sub-meta">Breakeven: ~1 cycle (0.10% fee)</div>
+              </td>
+              <td class="liq-cell">$5.93M</td>
+              <td>
+                <div class="delay-pill">15m+ Delayed</div>
+                <div class="sub-meta">53m ago</div>
+              </td>
+            </tr>
+            <tr>
+              <td class="rank-cell">#2</td>
+              <td>
+                <div class="asset-name">$COMP / USDT</div>
+                <div class="sub-meta">Long BYBIT / Short HYPERLIQUID</div>
+              </td>
+              <td><span class="badge badge-funding">Delta-Neutral Funding Arb</span></td>
+              <td class="metric-cell">+871.9% APR</td>
+              <td>
+                <div class="yield-main">+0.796% / 8h</div>
+                <div class="sub-meta">Breakeven: ~1 cycle (0.10% fee)</div>
+              </td>
+              <td class="liq-cell">$5.66M</td>
+              <td>
+                <div class="delay-pill">15m+ Delayed</div>
+                <div class="sub-meta">57m ago</div>
+              </td>
+            </tr>
+            <tr>
+              <td class="rank-cell">#3</td>
+              <td>
+                <div class="asset-name">$KORU / USDT</div>
+                <div class="sub-meta">Long BITGET / Short BYBIT</div>
+              </td>
+              <td><span class="badge badge-funding">Delta-Neutral Funding Arb</span></td>
+              <td class="metric-cell">+866.1% APR</td>
+              <td>
+                <div class="yield-main">+0.791% / 8h</div>
+                <div class="sub-meta">Breakeven: ~1 cycle (0.10% fee)</div>
+              </td>
+              <td class="liq-cell">$88.76M</td>
+              <td>
+                <div class="delay-pill">15m+ Delayed</div>
+                <div class="sub-meta">46m ago</div>
+              </td>
+            </tr>
+            <tr>
+              <td class="rank-cell">#4</td>
+              <td>
+                <div class="asset-name">$SNXX / USDT</div>
+                <div class="sub-meta">Long BITGET / Short BYBIT</div>
+              </td>
+              <td><span class="badge badge-funding">Delta-Neutral Funding Arb</span></td>
+              <td class="metric-cell">+857.5% APR</td>
+              <td>
+                <div class="yield-main">+0.783% / 8h</div>
+                <div class="sub-meta">Breakeven: ~1 cycle (0.10% fee)</div>
+              </td>
+              <td class="liq-cell">$63.95M</td>
+              <td>
+                <div class="delay-pill">15m+ Delayed</div>
+                <div class="sub-meta">46m ago</div>
+              </td>
+            </tr>
+            <tr>
+              <td class="rank-cell">#5</td>
+              <td>
+                <div class="asset-name">$BIGTIME / USDT</div>
+                <div class="sub-meta">Long HYPERLIQUID / Short BITGET</div>
+              </td>
+              <td><span class="badge badge-funding">Delta-Neutral Funding Arb</span></td>
+              <td class="metric-cell">+744.6% APR</td>
+              <td>
+                <div class="yield-main">+0.680% / 8h</div>
+                <div class="sub-meta">Breakeven: ~1 cycle (0.10% fee)</div>
+              </td>
+              <td class="liq-cell">$4.23M</td>
+              <td>
+                <div class="delay-pill">15m+ Delayed</div>
+                <div class="sub-meta">56m ago</div>
+              </td>
+            </tr>
+            <tr>
+              <td class="rank-cell">#6</td>
+              <td>
+                <div class="asset-name">$MUU / USDT</div>
+                <div class="sub-meta">Long BITGET / Short BYBIT</div>
+              </td>
+              <td><span class="badge badge-funding">Delta-Neutral Funding Arb</span></td>
+              <td class="metric-cell">+705.6% APR</td>
+              <td>
+                <div class="yield-main">+0.644% / 8h</div>
+                <div class="sub-meta">Breakeven: ~1 cycle (0.10% fee)</div>
+              </td>
+              <td class="liq-cell">$13.20M</td>
+              <td>
+                <div class="delay-pill">15m+ Delayed</div>
+                <div class="sub-meta">46m ago</div>
+              </td>
+            </tr>
+            <tr>
+              <td class="rank-cell">#7</td>
+              <td>
+                <div class="asset-name">$SOXS / USDT</div>
+                <div class="sub-meta">Long BYBIT / Short BITGET</div>
+              </td>
+              <td><span class="badge badge-funding">Delta-Neutral Funding Arb</span></td>
+              <td class="metric-cell">+649.0% APR</td>
+              <td>
+                <div class="yield-main">+0.593% / 8h</div>
+                <div class="sub-meta">Breakeven: ~1 cycle (0.10% fee)</div>
+              </td>
+              <td class="liq-cell">$92.96M</td>
+              <td>
+                <div class="delay-pill">15m+ Delayed</div>
+                <div class="sub-meta">46m ago</div>
+              </td>
+            </tr>
+            <tr>
+              <td class="rank-cell">#8</td>
+              <td>
+                <div class="asset-name">$MSTU / USDT</div>
+                <div class="sub-meta">BYBIT Perp</div>
+              </td>
+              <td><span class="badge badge-extreme">Extreme Perp Funding</span></td>
+              <td class="metric-cell">-850.1% APR</td>
+              <td>
+                <div class="yield-main">+0.776% / 8h</div>
+                <div class="sub-meta">Breakeven: ~1 cycle (0.10% fee)</div>
+              </td>
+              <td class="liq-cell">$2.35M</td>
+              <td>
+                <div class="delay-pill">15m+ Delayed</div>
+                <div class="sub-meta">56m ago</div>
+              </td>
+            </tr>
+            <tr>
+              <td class="rank-cell">#9</td>
+              <td>
+                <div class="asset-name">$NVDL / USDT</div>
+                <div class="sub-meta">Long BITGET / Short BYBIT</div>
+              </td>
+              <td><span class="badge badge-funding">Delta-Neutral Funding Arb</span></td>
+              <td class="metric-cell">+590.6% APR</td>
+              <td>
+                <div class="yield-main">+0.539% / 8h</div>
+                <div class="sub-meta">Breakeven: ~1 cycle (0.10% fee)</div>
+              </td>
+              <td class="liq-cell">$2.60M</td>
+              <td>
+                <div class="delay-pill">15m+ Delayed</div>
+                <div class="sub-meta">46m ago</div>
+              </td>
+            </tr>
+            <tr>
+              <td class="rank-cell">#10</td>
+              <td>
+                <div class="asset-name">$EVAA / USDT</div>
+                <div class="sub-meta">Buy BYBIT / Sell BITGET</div>
+              </td>
+              <td><span class="badge badge-spread">Cross-Exchange Perp Spread</span></td>
+              <td class="metric-cell">+1.427% Book (1.82% Mark)</td>
+              <td>
+                <div class="yield-main">+1.327% Net</div>
+                <div class="sub-meta">Breakeven: ~1 cycle (Instant) (0.10% fee)</div>
+              </td>
+              <td class="liq-cell">$167.16M</td>
+              <td>
+                <div class="delay-pill">15m+ Delayed</div>
+                <div class="sub-meta">16m ago</div>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="bottom-cta">
+      <h2>Stop Trading 15-Minute Old Spreads — Execute at Zero Latency</h2>
+      <p>
+        VIP subscribers receive instant 0-delay Telegram alerts with full L1 orderbook bid/ask quotes, exact entry basis,
+        and Bitget fee-discount execution links the millisecond a $2M+ liquidity spread opens.
+      </p>
+      
+      <div class="cta-row">
+        <a class="btn btn-secondary" href="https://t.me/ArbRadarLive" target="_blank" rel="noopener noreferrer">
+          📡 Join Free Delayed Alerts
+        </a>
+        <a class="btn btn-primary" href="https://t.me/BangArbRadar2026_bot?start=vip" target="_blank" rel="noopener noreferrer">
+          ⚡ Get 0-Delay VIP
+        </a>
+        <a class="btn btn-bitget" href="https://share.glassgs.com/u/7D06GSBP?clacCode=HELRJ0W0" target="_blank" rel="noopener noreferrer">
+          🟢 Trade on Bitget
+        </a>
+      </div>
+    </section>
+
+    <footer>
+      Arb Radar &copy; 2026 &middot; Pure quantitative market scanner for informational purposes only. Not financial advice.
+    </footer>
+  </div>
+</body>
+</html>
