@@ -5,9 +5,33 @@
     <link>https://bang1217.github.io/arbradar-live/</link>
     <description>Public 15m+ delayed institutional crypto perpetual funding rate spreads ($2M+ 24h liquidity gate) and Polymarket orderbook telemetry across Hyperliquid, Bybit, Bitget, BloFin, BingX, and Polymarket.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 12:48:53 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 12:58:53 GMT</lastBuildDate>
     <ttl>10</ttl>
     <atom:link href="https://bang1217.github.io/arbradar-live/funding.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Polymarket 5m Repricing -20.00 pp — Dota 2: OG vs Aurora (BO3) - DreamLeague Group Stage — Game 2 Winner</title>
+      <link>https://bang1217.github.io/arbradar-live/polymarket-case.html</link>
+      <description>15m+ delayed Polymarket CLOB repricing event. YES price shifted 0.405 -&gt; 0.205 (-20.00 pp). Top-of-book spread: 0.0100 | Liquidity: $79.0K | 24h volume: $430.7K. Snapshot: 2026-12-05 12:37:23 UTC. Free alerts: https://t.me/ArbRadarLive</description>
+      <guid isPermaLink="false">arbradar:POLY_5M_SPIKE:POLY_MKT:1508497:1796474243</guid>
+      <pubDate>Sat, 05 Dec 2026 12:37:23 GMT</pubDate>
+      <category>POLY_5M_SPIKE</category>
+    </item>
+    <item>
+      <title>$JCT/USDT Cross-Exchange Perp Spread +0.421% (BITGET vs BYBIT)</title>
+      <link>https://bang1217.github.io/arbradar-live/compare/bitget-vs-bybit/</link>
+      <description>15m+ delayed cross-exchange perpetual spread. Buy BITGET / Sell BYBIT on JCT/USDT. Executable L1 book spread: +0.421% (Mark spread: 0.00%) | Min 24h liquidity: $10.52M. Snapshot: 2026-12-05 12:34:53 UTC. Free Telegram alerts: https://t.me/ArbRadarLive</description>
+      <guid isPermaLink="false">arbradar:PERP_CROSS_SPREAD:SYM:JCT:1796474093</guid>
+      <pubDate>Sat, 05 Dec 2026 12:34:53 GMT</pubDate>
+      <category>PERP_CROSS_SPREAD</category>
+    </item>
+    <item>
+      <title>$O/USDT Cross-Exchange Perp Spread +0.065% (BITGET vs BYBIT)</title>
+      <link>https://bang1217.github.io/arbradar-live/compare/bitget-vs-bybit/</link>
+      <description>15m+ delayed cross-exchange perpetual spread. Buy BITGET / Sell BYBIT on O/USDT. Executable L1 book spread: +0.065% (Mark spread: 1.11%) | Min 24h liquidity: $6.65M. Snapshot: 2026-12-05 12:34:37 UTC. Free Telegram alerts: https://t.me/ArbRadarLive</description>
+      <guid isPermaLink="false">arbradar:PERP_CROSS_SPREAD:SYM:O:1796474078</guid>
+      <pubDate>Sat, 05 Dec 2026 12:34:37 GMT</pubDate>
+      <category>PERP_CROSS_SPREAD</category>
+    </item>
     <item>
       <title>$BTC/USDT Cross-Exchange Perp Spread +0.462% (BLOFIN vs BITGET)</title>
       <link>https://bang1217.github.io/arbradar-live/funding/btc/</link>
@@ -222,30 +246,6 @@
       <description>15m+ delayed cross-exchange perpetual spread. Buy BITGET / Sell BYBIT on UAI/USDT. Executable L1 book spread: +0.725% (Mark spread: 0.90%) | Min 24h liquidity: $11.74M. Snapshot: 2026-12-05 12:16:46 UTC. Free Telegram alerts: https://t.me/ArbRadarLive</description>
       <guid isPermaLink="false">arbradar:PERP_CROSS_SPREAD:SYM:UAI:1796473006</guid>
       <pubDate>Sat, 05 Dec 2026 12:16:46 GMT</pubDate>
-      <category>PERP_CROSS_SPREAD</category>
-    </item>
-    <item>
-      <title>$STABLE/USDT Cross-Exchange Perp Spread +0.593% (BITGET vs BYBIT)</title>
-      <link>https://bang1217.github.io/arbradar-live/compare/bitget-vs-bybit/</link>
-      <description>15m+ delayed cross-exchange perpetual spread. Buy BITGET / Sell BYBIT on STABLE/USDT. Executable L1 book spread: +0.593% (Mark spread: 0.74%) | Min 24h liquidity: $3.00M. Snapshot: 2026-12-05 12:16:46 UTC. Free Telegram alerts: https://t.me/ArbRadarLive</description>
-      <guid isPermaLink="false">arbradar:PERP_CROSS_SPREAD:SYM:STABLE:1796473006</guid>
-      <pubDate>Sat, 05 Dec 2026 12:16:46 GMT</pubDate>
-      <category>PERP_CROSS_SPREAD</category>
-    </item>
-    <item>
-      <title>$INIT/USDT Cross-Exchange Perp Spread +0.360% (BITGET vs BYBIT)</title>
-      <link>https://bang1217.github.io/arbradar-live/compare/bitget-vs-bybit/</link>
-      <description>15m+ delayed cross-exchange perpetual spread. Buy BITGET / Sell BYBIT on INIT/USDT. Executable L1 book spread: +0.360% (Mark spread: 0.26%) | Min 24h liquidity: $2.05M. Snapshot: 2026-12-05 12:16:17 UTC. Free Telegram alerts: https://t.me/ArbRadarLive</description>
-      <guid isPermaLink="false">arbradar:PERP_CROSS_SPREAD:SYM:INIT:1796472978</guid>
-      <pubDate>Sat, 05 Dec 2026 12:16:17 GMT</pubDate>
-      <category>PERP_CROSS_SPREAD</category>
-    </item>
-    <item>
-      <title>$ZEC/USDT Cross-Exchange Perp Spread +0.449% (BYBIT vs BITGET)</title>
-      <link>https://bang1217.github.io/arbradar-live/compare/bitget-vs-bybit/</link>
-      <description>15m+ delayed cross-exchange perpetual spread. Buy BYBIT / Sell BITGET on ZEC/USDT. Executable L1 book spread: +0.449% (Mark spread: 0.47%) | Min 24h liquidity: $270.35M. Snapshot: 2026-12-05 12:15:30 UTC. Free Telegram alerts: https://t.me/ArbRadarLive</description>
-      <guid isPermaLink="false">arbradar:PERP_CROSS_SPREAD:SYM:ZEC:1796472931</guid>
-      <pubDate>Sat, 05 Dec 2026 12:15:30 GMT</pubDate>
       <category>PERP_CROSS_SPREAD</category>
     </item>
   </channel>
