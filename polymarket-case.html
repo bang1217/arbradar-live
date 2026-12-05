@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Polymarket Binary Order-Book Depth &amp; Fee Worked Example — Arb Radar</title>
+  <meta name="description" content="Illustrative worked example showing how L2 order-book depth, VWAP slippage, and execution fees erase an apparent YES + NO < $1.00 binary market pricing gap at $500 and $2,000 sizes." />
+  <meta name="robots" content="index, follow" />
+  <style>
+    :root {
+      --bg: #070b14;
+      --bg-card: #0e1628;
+      --bg-soft: #111c33;
+      --border: #1e2d4d;
+      --text: #e6eefc;
+      --muted: #8fa3c8;
+      --accent: #00e5a0;
+      --accent-2: #38bdf8;
+      --amber: #f59e0b;
+      --danger: #f87171;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background: radial-gradient(circle at 15% 0%, #10203d 0%, var(--bg) 48%, #050810 100%);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+    .container {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 28px 20px 64px;
+    }
+    .hero {
+      background: linear-gradient(145deg, rgba(16, 28, 52, 0.94), rgba(10, 17, 32, 0.96));
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 28px 26px;
+      margin-bottom: 22px;
+      box-shadow: 0 18px 44px rgba(0, 0, 0, 0.42);
+    }
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    .pill-warn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(245, 158, 11, 0.14);
+      color: #fbbf24;
+      border: 1px solid rgba(245, 158, 11, 0.42);
+      border-radius: 999px;
+      padding: 5px 14px;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+    .pill-muted {
+      font-size: 12px;
+      color: var(--muted);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+    h1 {
+      font-size: clamp(24px, 3.6vw, 34px);
+      line-height: 1.2;
+      margin-bottom: 12px;
+      color: #ffffff;
+    }
+    .hero p {
+      color: var(--muted);
+      font-size: 15px;
+      max-width: 860px;
+    }
+    .callout {
+      margin-top: 16px;
+      padding: 13px 16px;
+      border-radius: 12px;
+      background: rgba(56, 189, 248, 0.08);
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      font-size: 13.5px;
+      color: #dbeafe;
+    }
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 14px;
+      margin-bottom: 22px;
+    }
+    .kpi {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px 20px;
+    }
+    .kpi-lbl {
+      font-size: 11.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+    .kpi-val {
+      font-size: 26px;
+      font-weight: 800;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      margin-bottom: 4px;
+    }
+    .kpi-sub { font-size: 12.5px; color: var(--muted); }
+    .green { color: var(--accent); }
+    .amber { color: var(--amber); }
+    .red { color: var(--danger); }
+    .panel {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+      margin-bottom: 22px;
+    }
+    .panel-head {
+      padding: 16px 20px;
+      background: rgba(15, 25, 45, 0.85);
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+    .panel-title { font-size: 16px; font-weight: 700; color: #f8fafc; }
+    .panel-note { font-size: 12px; color: var(--muted); }
+    .split-books {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 0;
+    }
+    .book-col {
+      border-right: 1px solid var(--border);
+    }
+    .book-col:last-child { border-right: none; }
+    .book-subhead {
+      padding: 10px 18px;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      background: rgba(9, 15, 28, 0.7);
+      border-bottom: 1px solid var(--border);
+      color: var(--accent-2);
+    }
+    .table-wrap { overflow-x: auto; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    th, td {
+      padding: 11px 16px;
+      text-align: left;
+      border-bottom: 1px solid rgba(30, 45, 77, 0.55);
+      font-size: 13.5px;
+    }
+    th {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      background: rgba(9, 15, 28, 0.55);
+    }
+    td.num, th.num {
+      text-align: right;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+    .notes-box {
+      padding: 18px 22px;
+      display: grid;
+      gap: 10px;
+      font-size: 14px;
+      color: #cbd5e1;
+    }
+    .notes-box ul {
+      padding-left: 20px;
+      display: grid;
+      gap: 6px;
+    }
+    .cta-panel {
+      background: linear-gradient(135deg, rgba(17, 32, 62, 0.95), rgba(8, 22, 34, 0.95));
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 20px;
+    }
+    .cta-panel h2 { font-size: 19px; color: #ffffff; margin-bottom: 8px; }
+    .cta-panel p { font-size: 14px; color: var(--muted); margin-bottom: 16px; max-width: 780px; }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 11px 18px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 14px;
+      text-decoration: none;
+    }
+    .btn-main {
+      background: linear-gradient(135deg, #00e5a0, #10b981);
+      color: #051310;
+    }
+    .btn-tg {
+      background: rgba(56, 189, 248, 0.14);
+      color: #7dd3fc;
+      border: 1px solid rgba(56, 189, 248, 0.45);
+    }
+    footer {
+      text-align: center;
+      font-size: 12px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <div class="pill-row">
+        <span class="pill-warn">Illustrative Worked Example &middot; Read-Only Educational Breakdown</span>
+        <span class="pill-muted">Binary CLOB Depth &amp; Fee Audit</span>
+      </div>
+      <h1>Why YES + NO &lt; $1.00 on Polymarket Often Disappears Once Size &amp; Fees Hit the Book</h1>
+      <p>
+        Top-of-book (L1) scanners frequently flag binary markets where <strong>YES Best Ask + NO Best Ask &lt; $1.00</strong>.
+        This <strong>Illustrative Worked Example</strong> walks through a realistic CLOB ask ladder to show how order-book depth
+        (VWAP slippage) and execution fees erase an apparent 2.00pp headline gap at <strong>$500</strong> and <strong>$2,000</strong> paired ticket sizes.
+      </p>
+      <div class="callout">
+        <strong>Note:</strong> All quotes and depth levels below are synthetic numbers constructed for an
+        <strong>Illustrative Worked Example</strong>. They are not live market quotes, trade recommendations, or guaranteed returns.
+      </div>
+    </header>
+
+    <section class="grid-3">
+      <div class="kpi">
+        <div class="kpi-lbl">Headline L1 Quote (200-Share Cap)</div>
+        <div class="kpi-val green">$0.9800</div>
+        <div class="kpi-sub">YES Ask $0.540 + NO Ask $0.440 &rarr; apparent +$0.0200 (+2.04% pre-fee)</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-lbl">$500 Paired Size (After Depth + 1% Fee)</div>
+        <div class="kpi-val amber">-$1.57 (-0.31%)</div>
+        <div class="kpi-sub">Pre-fee VWAP climbs to $0.9932 (+$3.40), then 1% fee ($4.97) flips P&amp;L negative</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-lbl">$2,000 Paired Size (After Depth + 1% Fee)</div>
+        <div class="kpi-val red">-$81.41 (-3.91%)</div>
+        <div class="kpi-sub">Walking L1–L4 pushes combined VWAP to $1.0304 (-$60.80 before fees alone)</div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head">
+        <div class="panel-title">Step 1: Illustrative L2 Ask Order-Book Snapshot (YES vs. NO)</div>
+        <div class="panel-note">Buying 1 YES + 1 NO share pays exactly $1.00 USDC at binary settlement</div>
+      </div>
+      <div class="split-books">
+        <div class="book-col">
+          <div class="book-subhead">YES Ask Ladder (Illustrative)</div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Level</th>
+                  <th class="num">Ask Price</th>
+                  <th class="num">Size (Shares)</th>
+                  <th class="num">Cum. Shares</th>
+                  <th class="num">Level Cost</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>L1 (Best Ask)</td><td class="num">$0.540</td><td class="num">200</td><td class="num">200</td><td class="num">$108.00</td></tr>
+                <tr><td>L2</td><td class="num">$0.550</td><td class="num">300</td><td class="num">500</td><td class="num">$165.00</td></tr>
+                <tr><td>L3</td><td class="num">$0.562</td><td class="num">600</td><td class="num">1,100</td><td class="num">$337.20</td></tr>
+                <tr><td>L4</td><td class="num">$0.576</td><td class="num">900</td><td class="num">2,000</td><td class="num">$518.40</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div class="book-col">
+          <div class="book-subhead">NO Ask Ladder (Illustrative)</div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Level</th>
+                  <th class="num">Ask Price</th>
+                  <th class="num">Size (Shares)</th>
+                  <th class="num">Cum. Shares</th>
+                  <th class="num">Level Cost</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>L1 (Best Ask)</td><td class="num">$0.440</td><td class="num">200</td><td class="num">200</td><td class="num">$88.00</td></tr>
+                <tr><td>L2</td><td class="num">$0.452</td><td class="num">300</td><td class="num">500</td><td class="num">$135.60</td></tr>
+                <tr><td>L3</td><td class="num">$0.464</td><td class="num">600</td><td class="num">1,100</td><td class="num">$278.40</td></tr>
+                <tr><td>L4</td><td class="num">$0.478</td><td class="num">900</td><td class="num">2,000</td><td class="num">$430.20</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head">
+        <div class="panel-title">Step 2: Realized VWAP, Slippage &amp; Fee Impact by Ticket Size</div>
+        <div class="panel-note">Illustrative 1.0% execution/taker friction models fee-enabled markets &amp; crossing friction</div>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Execution Scenario</th>
+              <th class="num">YES VWAP</th>
+              <th class="num">NO VWAP</th>
+              <th class="num">Combined VWAP</th>
+              <th class="num">Pre-Fee Cost</th>
+              <th class="num">Slippage vs L1</th>
+              <th class="num">Pre-Fee P&amp;L</th>
+              <th class="num">Est. 1% Fee</th>
+              <th class="num">Net P&amp;L (After Fee)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>L1 Headline</strong> (200 pairs max)</td>
+              <td class="num">$0.5400</td>
+              <td class="num">$0.4400</td>
+              <td class="num green">$0.9800</td>
+              <td class="num">$196.00</td>
+              <td class="num">$0.00</td>
+              <td class="num green">+$4.00 (+2.04%)</td>
+              <td class="num">$1.96</td>
+              <td class="num green">+$2.04 (+1.03%)</td>
+            </tr>
+            <tr>
+              <td><strong>$500 Ticket</strong> (500 pairs, L1–L2)</td>
+              <td class="num">$0.5460</td>
+              <td class="num">$0.4472</td>
+              <td class="num amber">$0.9932</td>
+              <td class="num">$496.60</td>
+              <td class="num">$6.60</td>
+              <td class="num amber">+$3.40 (+0.68%)</td>
+              <td class="num">$4.97</td>
+              <td class="num red">-$1.57 (-0.31%)</td>
+            </tr>
+            <tr>
+              <td><strong>$2,000 Ticket</strong> (2,000 pairs, L1–L4)</td>
+              <td class="num">$0.5643</td>
+              <td class="num">$0.4661</td>
+              <td class="num red">$1.0304</td>
+              <td class="num">$2,060.80</td>
+              <td class="num">$100.80</td>
+              <td class="num red">-$60.80 (-2.95%)</td>
+              <td class="num">$20.61</td>
+              <td class="num red">-$81.41 (-3.91%)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head">
+        <div class="panel-title">Step 3: Practical Friction Points That Headline Scanners Miss</div>
+      </div>
+      <div class="notes-box">
+        <ul>
+          <li><strong>Thin L1 quotes exaggerate edge:</strong> In the $500 case above, L1 only holds 200 shares per side. Filling the remaining 300 shares at L2 burns $6.60 (66% of the $10.00 headline gap) before fees are even counted.</li>
+          <li><strong>Fee schedules &amp; execution costs matter:</strong> Standard maker fills on Polymarket can carry 0% fee, but crossing the spread on fee-enabled markets (or accounting for taker fees, relayer/gas overhead, and adverse selection) immediately turns a thin +0.68% pre-fee gap negative (-0.31%).</li>
+          <li><strong>Non-atomic leg risk:</strong> Buying YES and NO are separate CLOB orders. If one leg fills at L1 while a bot pulls the opposite book, you are left holding directional binary exposure rather than a locked $1.00 payoff.</li>
+          <li><strong>Capital lockup &amp; tail markets:</strong> Locking USDC until resolution carries opportunity cost, and near-settled contracts (&gt;= $0.95 or &lt;= $0.05) rarely justify execution risk. Arb Radar filters out tail-end 5m spikes (&gt;= 0.95 / &lt;= 0.05) and reports Polymarket 5m moves strictly as repricing telemetry — never as "yield".</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="cta-panel">
+      <h2>Explore Arb Radar (Read-Only Delayed Feed)</h2>
+      <p>
+        Arb Radar scans perpetual funding spreads across Hyperliquid, Bybit, Bitget, BloFin, and BingX alongside Polymarket CLOB orderbook telemetry approximately every 15 seconds. Public web and Telegram feeds are delayed by at least 15 minutes.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-main" href="https://bang1217.github.io/arbradar-live/?utm_source=reddit&amp;utm_campaign=tool_thread" target="_blank" rel="noopener noreferrer">
+          📊 Open Main Arb Radar Dashboard
+        </a>
+        <a class="btn btn-tg" href="https://t.me/ArbRadarLive?utm_source=reddit&amp;utm_campaign=tool_thread" target="_blank" rel="noopener noreferrer">
+          📡 Free Delayed Alerts (@ArbRadarLive)
+        </a>
+      </div>
+    </section>
+
+    <footer>
+      Arb Radar &copy; 2026 &middot; Illustrative Worked Example for informational and educational purposes only. Not financial advice.
+    </footer>
+  </div>
+</body>
+</html>

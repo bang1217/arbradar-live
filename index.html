@@ -144,6 +144,30 @@
       color: #051310;
       box-shadow: 0 8px 24px rgba(0, 229, 160, 0.24);
     }
+    .partner-tag {
+      font-size: 10px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 2px 6px;
+      border-radius: 999px;
+      background: rgba(0, 0, 0, 0.22);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      color: inherit;
+    }
+    .partner-disclosure {
+      margin-top: 8px;
+      font-size: 11.5px;
+      color: var(--muted);
+    }
+    .case-link {
+      color: var(--accent-2);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .case-link:hover {
+      text-decoration: underline;
+    }
     .kpi-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
@@ -332,7 +356,7 @@
     <header class="hero">
       <div class="top-pill-row">
         <span class="live-pill"><span class="live-dot"></span> Auto-Updated Every 10 Min &middot; 15m Delayed Feed</span>
-        <span class="updated-tag">Last Sync: 2026-12-05 11:13 UTC</span>
+        <span class="updated-tag">Last Sync: 2026-12-05 11:21 UTC</span>
       </div>
       <h1>Free Crypto Funding Rate &amp; Polymarket Arbitrage Scanner</h1>
       <p class="hero-sub">
@@ -346,17 +370,20 @@
           📡 Join Free Delayed Alerts
         </a>
         <a class="btn btn-primary" href="https://t.me/BangArbRadar2026_bot?start=vip" target="_blank" rel="noopener noreferrer">
-          ⚡ Get 0-Delay VIP
+          ⚡ Upgrade to VIP Alerts
         </a>
-        <a class="btn btn-blofin" href="https://blofin.com/referral/activity-invite-earn?source=more&amp;referral_code=h7GfDc&amp;invite_type=4&amp;invite_id=23" target="_blank" rel="noopener noreferrer">
-          🟠 Trade on BloFin
+        <a class="btn btn-blofin" href="https://blofin.com/referral/activity-invite-earn?source=more&amp;referral_code=h7GfDc&amp;invite_type=4&amp;invite_id=23" target="_blank" rel="noopener noreferrer sponsored">
+          🟠 Trade on BloFin <span class="partner-tag">Partner link</span>
         </a>
-        <a class="btn btn-bingx" href="https://bingxdao.com/invite/F5GG3P/" target="_blank" rel="noopener noreferrer">
-          🔵 Trade on BingX
+        <a class="btn btn-bingx" href="https://bingxdao.com/invite/F5GG3P/" target="_blank" rel="noopener noreferrer sponsored">
+          🔵 Trade on BingX <span class="partner-tag">Partner link</span>
         </a>
-        <a class="btn btn-bitget" href="https://share.glassgs.com/u/7D06GSBP?clacCode=HELRJ0W0" target="_blank" rel="noopener noreferrer">
-          🟢 Trade on Bitget
+        <a class="btn btn-bitget" href="https://share.glassgs.com/u/7D06GSBP?clacCode=HELRJ0W0" target="_blank" rel="noopener noreferrer sponsored">
+          🟢 Trade on Bitget <span class="partner-tag">Partner link</span>
         </a>
+      </div>
+      <div class="partner-disclosure">
+        Disclosure: BloFin, BingX, and Bitget buttons are Partner links (referral commission may apply at no extra cost to you).
       </div>
     </header>
 
@@ -381,8 +408,8 @@
 
     <section class="panel">
       <div class="panel-head">
-        <div class="panel-title">Top 10 Highest-Yield Valid Signals (15-Min Delayed)</div>
-        <div class="panel-note">Zero-rate glitches removed &middot; Est. 8h Net Yield assumes 0.10% bilateral taker fee</div>
+        <div class="panel-title">Top 10 Delayed Signals (15-Min Minimum Publication Delay)</div>
+        <div class="panel-note">Zero-rate glitches &amp; Polymarket tail-end markets (&gt;=0.95 / &lt;=0.05) filtered &middot; <a class="case-link" href="polymarket-case.html">Polymarket Depth &amp; Fee Case Study &rarr;</a></div>
       </div>
       <div class="table-wrap">
         <table>
@@ -391,10 +418,10 @@
               <th>#</th>
               <th>Asset / Execution Legs</th>
               <th>Strategy</th>
-              <th>Gross Yield / Edge</th>
-              <th>Est. 8h Net Yield &amp; Breakeven</th>
-              <th>Min 24h Liquidity</th>
-              <th>Feed Latency</th>
+              <th>Headline Metric</th>
+              <th>Est. 8h Net Yield / L1 Telemetry</th>
+              <th>24h Volume / Liq</th>
+              <th>Actual Delay &amp; Snapshot UTC</th>
             </tr>
           </thead>
           <tbody>
@@ -413,8 +440,8 @@
               </td>
               <td class="liq-cell">$5.72M</td>
               <td>
-                <div class="delay-pill">15m+ Delayed</div>
-                <div class="sub-meta">1h 13m ago</div>
+                <div class="delay-pill">Delayed 1h 21m</div>
+                <div class="sub-meta">Snapshot: 2026-12-05 10:00:30 UTC</div>
               </td>
             </tr>
             <tr>
@@ -431,8 +458,8 @@
               </td>
               <td class="liq-cell">$6.58M</td>
               <td>
-                <div class="delay-pill">15m+ Delayed</div>
-                <div class="sub-meta">4h 10m ago</div>
+                <div class="delay-pill">Delayed 4h 19m</div>
+                <div class="sub-meta">Snapshot: 2026-12-05 07:02:42 UTC</div>
               </td>
             </tr>
             <tr>
@@ -449,8 +476,8 @@
               </td>
               <td class="liq-cell">$4.23M</td>
               <td>
-                <div class="delay-pill">15m+ Delayed</div>
-                <div class="sub-meta">6h 13m ago</div>
+                <div class="delay-pill">Delayed 6h 21m</div>
+                <div class="sub-meta">Snapshot: 2026-12-05 05:00:25 UTC</div>
               </td>
             </tr>
             <tr>
@@ -467,8 +494,8 @@
               </td>
               <td class="liq-cell">$159.79M</td>
               <td>
-                <div class="delay-pill">15m+ Delayed</div>
-                <div class="sub-meta">7h 0m ago</div>
+                <div class="delay-pill">Delayed 7h 8m</div>
+                <div class="sub-meta">Snapshot: 2026-12-05 04:13:12 UTC</div>
               </td>
             </tr>
             <tr>
@@ -485,8 +512,8 @@
               </td>
               <td class="liq-cell">$7.11M</td>
               <td>
-                <div class="delay-pill">15m+ Delayed</div>
-                <div class="sub-meta">1h 16m ago</div>
+                <div class="delay-pill">Delayed 1h 24m</div>
+                <div class="sub-meta">Snapshot: 2026-12-05 09:57:30 UTC</div>
               </td>
             </tr>
             <tr>
@@ -503,8 +530,8 @@
               </td>
               <td class="liq-cell">$2.66M</td>
               <td>
-                <div class="delay-pill">15m+ Delayed</div>
-                <div class="sub-meta">3h 31m ago</div>
+                <div class="delay-pill">Delayed 3h 39m</div>
+                <div class="sub-meta">Snapshot: 2026-12-05 07:42:19 UTC</div>
               </td>
             </tr>
             <tr>
@@ -521,8 +548,8 @@
               </td>
               <td class="liq-cell">$5.66M</td>
               <td>
-                <div class="delay-pill">15m+ Delayed</div>
-                <div class="sub-meta">8h 59m ago</div>
+                <div class="delay-pill">Delayed 9h 8m</div>
+                <div class="sub-meta">Snapshot: 2026-12-05 02:13:50 UTC</div>
               </td>
             </tr>
             <tr>
@@ -539,8 +566,8 @@
               </td>
               <td class="liq-cell">$88.76M</td>
               <td>
-                <div class="delay-pill">15m+ Delayed</div>
-                <div class="sub-meta">8h 48m ago</div>
+                <div class="delay-pill">Delayed 8h 57m</div>
+                <div class="sub-meta">Snapshot: 2026-12-05 02:24:47 UTC</div>
               </td>
             </tr>
             <tr>
@@ -557,8 +584,8 @@
               </td>
               <td class="liq-cell">$63.95M</td>
               <td>
-                <div class="delay-pill">15m+ Delayed</div>
-                <div class="sub-meta">8h 48m ago</div>
+                <div class="delay-pill">Delayed 8h 57m</div>
+                <div class="sub-meta">Snapshot: 2026-12-05 02:24:47 UTC</div>
               </td>
             </tr>
             <tr>
@@ -575,8 +602,8 @@
               </td>
               <td class="liq-cell">$13.20M</td>
               <td>
-                <div class="delay-pill">15m+ Delayed</div>
-                <div class="sub-meta">8h 48m ago</div>
+                <div class="delay-pill">Delayed 8h 57m</div>
+                <div class="sub-meta">Snapshot: 2026-12-05 02:24:47 UTC</div>
               </td>
             </tr>
           </tbody>
@@ -585,10 +612,10 @@
     </section>
 
     <section class="bottom-cta">
-      <h2>Stop Trading 15-Minute Old Spreads — Execute at Zero Latency</h2>
+      <h2>Stop Trading 15-Minute Old Spreads — Upgrade to VIP Alerts</h2>
       <p>
-        VIP subscribers receive instant 0-delay Telegram alerts with full L1 orderbook bid/ask quotes, exact entry basis,
-        and direct BloFin, BingX &amp; Bitget execution links the millisecond a $2M+ liquidity spread opens.
+        VIP alerts have no added publication delay. Markets are scanned approximately every 15 seconds.
+        VIP members receive full L1 orderbook bid/ask quotes, exact entry basis, and direct venue links as soon as a $2M+ liquidity spread is detected.
       </p>
       
       <div class="cta-row">
@@ -596,17 +623,20 @@
           📡 Join Free Delayed Alerts
         </a>
         <a class="btn btn-primary" href="https://t.me/BangArbRadar2026_bot?start=vip" target="_blank" rel="noopener noreferrer">
-          ⚡ Get 0-Delay VIP
+          ⚡ Upgrade to VIP Alerts
         </a>
-        <a class="btn btn-blofin" href="https://blofin.com/referral/activity-invite-earn?source=more&amp;referral_code=h7GfDc&amp;invite_type=4&amp;invite_id=23" target="_blank" rel="noopener noreferrer">
-          🟠 Trade on BloFin
+        <a class="btn btn-blofin" href="https://blofin.com/referral/activity-invite-earn?source=more&amp;referral_code=h7GfDc&amp;invite_type=4&amp;invite_id=23" target="_blank" rel="noopener noreferrer sponsored">
+          🟠 Trade on BloFin <span class="partner-tag">Partner link</span>
         </a>
-        <a class="btn btn-bingx" href="https://bingxdao.com/invite/F5GG3P/" target="_blank" rel="noopener noreferrer">
-          🔵 Trade on BingX
+        <a class="btn btn-bingx" href="https://bingxdao.com/invite/F5GG3P/" target="_blank" rel="noopener noreferrer sponsored">
+          🔵 Trade on BingX <span class="partner-tag">Partner link</span>
         </a>
-        <a class="btn btn-bitget" href="https://share.glassgs.com/u/7D06GSBP?clacCode=HELRJ0W0" target="_blank" rel="noopener noreferrer">
-          🟢 Trade on Bitget
+        <a class="btn btn-bitget" href="https://share.glassgs.com/u/7D06GSBP?clacCode=HELRJ0W0" target="_blank" rel="noopener noreferrer sponsored">
+          🟢 Trade on Bitget <span class="partner-tag">Partner link</span>
         </a>
+      </div>
+      <div class="partner-disclosure">
+        Disclosure: BloFin, BingX, and Bitget buttons are Partner links (referral commission may apply at no extra cost to you).
       </div>
     </section>
 
