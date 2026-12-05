@@ -5,9 +5,49 @@
     <link>https://bang1217.github.io/arbradar-live/</link>
     <description>Public 15m+ delayed institutional crypto perpetual funding rate spreads ($2M+ 24h liquidity gate) and Polymarket orderbook telemetry across Hyperliquid, Bybit, Bitget, BloFin, BingX, and Polymarket.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 12:28:39 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 12:38:53 GMT</lastBuildDate>
     <ttl>10</ttl>
     <atom:link href="https://bang1217.github.io/arbradar-live/funding.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Polymarket 5m Repricing -8.00 pp — Counter-Strike: Aurora Gaming vs Team Falcons (BO3) - PGL Major Singapore Stage 3 — Map 2 Winner</title>
+      <link>https://bang1217.github.io/arbradar-live/polymarket-case.html</link>
+      <description>15m+ delayed Polymarket CLOB repricing event. YES price shifted 0.425 -&gt; 0.345 (-8.00 pp). Top-of-book spread: 0.0100 | Liquidity: $73.2K | 24h volume: $125.0K. Snapshot: 2026-12-05 12:17:16 UTC. Free alerts: https://t.me/ArbRadarLive</description>
+      <guid isPermaLink="false">arbradar:POLY_5M_SPIKE:POLY_MKT:1506815:1796473036</guid>
+      <pubDate>Sat, 05 Dec 2026 12:17:16 GMT</pubDate>
+      <category>POLY_5M_SPIKE</category>
+    </item>
+    <item>
+      <title>$UAI/USDT Cross-Exchange Perp Spread +0.725% (BITGET vs BYBIT)</title>
+      <link>https://bang1217.github.io/arbradar-live/compare/bitget-vs-bybit/</link>
+      <description>15m+ delayed cross-exchange perpetual spread. Buy BITGET / Sell BYBIT on UAI/USDT. Executable L1 book spread: +0.725% (Mark spread: 0.90%) | Min 24h liquidity: $11.74M. Snapshot: 2026-12-05 12:16:46 UTC. Free Telegram alerts: https://t.me/ArbRadarLive</description>
+      <guid isPermaLink="false">arbradar:PERP_CROSS_SPREAD:SYM:UAI:1796473006</guid>
+      <pubDate>Sat, 05 Dec 2026 12:16:46 GMT</pubDate>
+      <category>PERP_CROSS_SPREAD</category>
+    </item>
+    <item>
+      <title>$STABLE/USDT Cross-Exchange Perp Spread +0.593% (BITGET vs BYBIT)</title>
+      <link>https://bang1217.github.io/arbradar-live/compare/bitget-vs-bybit/</link>
+      <description>15m+ delayed cross-exchange perpetual spread. Buy BITGET / Sell BYBIT on STABLE/USDT. Executable L1 book spread: +0.593% (Mark spread: 0.74%) | Min 24h liquidity: $3.00M. Snapshot: 2026-12-05 12:16:46 UTC. Free Telegram alerts: https://t.me/ArbRadarLive</description>
+      <guid isPermaLink="false">arbradar:PERP_CROSS_SPREAD:SYM:STABLE:1796473006</guid>
+      <pubDate>Sat, 05 Dec 2026 12:16:46 GMT</pubDate>
+      <category>PERP_CROSS_SPREAD</category>
+    </item>
+    <item>
+      <title>$INIT/USDT Cross-Exchange Perp Spread +0.360% (BITGET vs BYBIT)</title>
+      <link>https://bang1217.github.io/arbradar-live/compare/bitget-vs-bybit/</link>
+      <description>15m+ delayed cross-exchange perpetual spread. Buy BITGET / Sell BYBIT on INIT/USDT. Executable L1 book spread: +0.360% (Mark spread: 0.26%) | Min 24h liquidity: $2.05M. Snapshot: 2026-12-05 12:16:17 UTC. Free Telegram alerts: https://t.me/ArbRadarLive</description>
+      <guid isPermaLink="false">arbradar:PERP_CROSS_SPREAD:SYM:INIT:1796472978</guid>
+      <pubDate>Sat, 05 Dec 2026 12:16:17 GMT</pubDate>
+      <category>PERP_CROSS_SPREAD</category>
+    </item>
+    <item>
+      <title>$ZEC/USDT Cross-Exchange Perp Spread +0.449% (BYBIT vs BITGET)</title>
+      <link>https://bang1217.github.io/arbradar-live/compare/bitget-vs-bybit/</link>
+      <description>15m+ delayed cross-exchange perpetual spread. Buy BYBIT / Sell BITGET on ZEC/USDT. Executable L1 book spread: +0.449% (Mark spread: 0.47%) | Min 24h liquidity: $270.35M. Snapshot: 2026-12-05 12:15:30 UTC. Free Telegram alerts: https://t.me/ArbRadarLive</description>
+      <guid isPermaLink="false">arbradar:PERP_CROSS_SPREAD:SYM:ZEC:1796472931</guid>
+      <pubDate>Sat, 05 Dec 2026 12:15:30 GMT</pubDate>
+      <category>PERP_CROSS_SPREAD</category>
+    </item>
     <item>
       <title>Polymarket 5m Repricing +10.00 pp — Counter-Strike: fnatic vs BIG (BO3) - ROG Journey Playoffs — Match Winner</title>
       <link>https://bang1217.github.io/arbradar-live/polymarket-case.html</link>
@@ -206,46 +246,6 @@
       <description>15m+ delayed cross-exchange perpetual spread. Buy BITGET / Sell BYBIT on WLFI/USDT. Executable L1 book spread: +0.131% (Mark spread: 1.19%) | Min 24h liquidity: $9.01M. Snapshot: 2026-12-05 11:34:15 UTC. Free Telegram alerts: https://t.me/ArbRadarLive</description>
       <guid isPermaLink="false">arbradar:PERP_CROSS_SPREAD:SYM:WLFI:1796470455</guid>
       <pubDate>Sat, 05 Dec 2026 11:34:15 GMT</pubDate>
-      <category>PERP_CROSS_SPREAD</category>
-    </item>
-    <item>
-      <title>Polymarket 5m Repricing -10.00 pp — Counter-Strike: Aurora Gaming vs Team Falcons (BO3) - PGL Major Singapore Stage 3 — Map 1 Winner</title>
-      <link>https://bang1217.github.io/arbradar-live/polymarket-case.html</link>
-      <description>15m+ delayed Polymarket CLOB repricing event. YES price shifted 0.865 -&gt; 0.765 (-10.00 pp). Top-of-book spread: 0.0100 | Liquidity: $72.0K | 24h volume: $369.6K. Snapshot: 2026-12-05 11:32:15 UTC. Free alerts: https://t.me/ArbRadarLive</description>
-      <guid isPermaLink="false">arbradar:POLY_5M_SPIKE:POLY_MKT:1506815:1796470335</guid>
-      <pubDate>Sat, 05 Dec 2026 11:32:15 GMT</pubDate>
-      <category>POLY_5M_SPIKE</category>
-    </item>
-    <item>
-      <title>Polymarket 5m Repricing +10.00 pp — Chisinau 2: Kilian Feldbausch vs Luka Lopatic</title>
-      <link>https://bang1217.github.io/arbradar-live/polymarket-case.html</link>
-      <description>15m+ delayed Polymarket CLOB repricing event. YES price shifted 0.515 -&gt; 0.615 (+10.00 pp). Top-of-book spread: 0.0100 | Liquidity: $99.4K | 24h volume: $154.0K. Snapshot: 2026-12-05 11:32:15 UTC. Free alerts: https://t.me/ArbRadarLive</description>
-      <guid isPermaLink="false">arbradar:POLY_5M_SPIKE:POLY_MKT:1505535:1796470335</guid>
-      <pubDate>Sat, 05 Dec 2026 11:32:15 GMT</pubDate>
-      <category>POLY_5M_SPIKE</category>
-    </item>
-    <item>
-      <title>Polymarket 5m Repricing -9.00 pp — Counter-Strike: G2 vs Spirit (BO3) - PGL Major Singapore Stage 3 — Map 1 Winner</title>
-      <link>https://bang1217.github.io/arbradar-live/polymarket-case.html</link>
-      <description>15m+ delayed Polymarket CLOB repricing event. YES price shifted 0.305 -&gt; 0.215 (-9.00 pp). Top-of-book spread: 0.0100 | Liquidity: $176.1K | 24h volume: $319.4K. Snapshot: 2026-12-05 11:32:15 UTC. Free alerts: https://t.me/ArbRadarLive</description>
-      <guid isPermaLink="false">arbradar:POLY_5M_SPIKE:POLY_MKT:1506748:1796470335</guid>
-      <pubDate>Sat, 05 Dec 2026 11:32:15 GMT</pubDate>
-      <category>POLY_5M_SPIKE</category>
-    </item>
-    <item>
-      <title>$VVV/USDT Cross-Exchange Perp Spread +0.443% (BITGET vs HYPERLIQUID)</title>
-      <link>https://bang1217.github.io/arbradar-live/</link>
-      <description>15m+ delayed cross-exchange perpetual spread. Buy BITGET / Sell HYPERLIQUID on VVV/USDT. Executable L1 book spread: +0.443% (Mark spread: 0.09%) | Min 24h liquidity: $3.15M. Snapshot: 2026-12-05 11:29:31 UTC. Free Telegram alerts: https://t.me/ArbRadarLive</description>
-      <guid isPermaLink="false">arbradar:PERP_CROSS_SPREAD:SYM:VVV:1796470171</guid>
-      <pubDate>Sat, 05 Dec 2026 11:29:31 GMT</pubDate>
-      <category>PERP_CROSS_SPREAD</category>
-    </item>
-    <item>
-      <title>$EUL/USDT Cross-Exchange Perp Spread +0.356% (BITGET vs BYBIT)</title>
-      <link>https://bang1217.github.io/arbradar-live/compare/bitget-vs-bybit/</link>
-      <description>15m+ delayed cross-exchange perpetual spread. Buy BITGET / Sell BYBIT on EUL/USDT. Executable L1 book spread: +0.356% (Mark spread: 0.36%) | Min 24h liquidity: $2.21M. Snapshot: 2026-12-05 11:28:30 UTC. Free Telegram alerts: https://t.me/ArbRadarLive</description>
-      <guid isPermaLink="false">arbradar:PERP_CROSS_SPREAD:SYM:EUL:1796470110</guid>
-      <pubDate>Sat, 05 Dec 2026 11:28:30 GMT</pubDate>
       <category>PERP_CROSS_SPREAD</category>
     </item>
   </channel>
