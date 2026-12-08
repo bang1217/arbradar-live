@@ -5,13 +5,93 @@
     <link>https://bang1217.github.io/arbradar-live/</link>
     <description>Public 15m+ delayed institutional crypto perpetual funding rate spreads ($2M+ 24h liquidity gate) and Polymarket orderbook telemetry across Hyperliquid, Bybit, Bitget, BloFin, BingX, and Polymarket.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 21:39:28 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 21:49:43 GMT</lastBuildDate>
     <ttl>10</ttl>
     <atom:link href="https://bang1217.github.io/arbradar-live/funding.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Polymarket Book Mispricing +12.90% — FC Bayern München vs. SK Slavia Praha</title>
+      <link>https://bang1217.github.io/arbradar-live/polymarket-case.html</link>
+      <description>Delayed Polymarket multi-outcome orderbook snapshot (15m delay) across 3 legs. Executable orderbook gap: +12.90% | 24h volume: $2.19M | Captured: 2026-12-08 21:34:43 UTC | Delay: 15m. Orderbook depth, slippage, and resolution rules apply. Free alerts: https://t.me/ArbRadarLive</description>
+      <guid isPermaLink="false">arbradar:POLY_SUM_DEV:POLY_EV:1475118:1796765684</guid>
+      <pubDate>Tue, 08 Dec 2026 21:34:43 GMT</pubDate>
+      <category>POLY_SUM_DEV</category>
+    </item>
+    <item>
+      <title>Polymarket 5m Repricing -45.00 pp — FC Barcelona vs. Manchester City FC — FC Barcelona</title>
+      <link>https://bang1217.github.io/arbradar-live/polymarket-case.html</link>
+      <description>Delayed Polymarket CLOB repricing snapshot (15m delay). YES price shifted 0.725 -&gt; 0.275 (-45.00 pp). Top-of-book spread: 0.0100 | Liquidity: $212.3K | 24h volume: $2.59M | Captured: 2026-12-08 21:34:43 UTC | Delay: 15m. Free alerts: https://t.me/ArbRadarLive</description>
+      <guid isPermaLink="false">arbradar:POLY_5M_SPIKE:POLY_MKT:1475122:1796765684</guid>
+      <pubDate>Tue, 08 Dec 2026 21:34:43 GMT</pubDate>
+      <category>POLY_5M_SPIKE</category>
+    </item>
+    <item>
+      <title>Polymarket 5m Repricing +13.00 pp — FC Bayern München vs. SK Slavia Praha — Draw (FC Bayern München vs. SK Slavia Praha)</title>
+      <link>https://bang1217.github.io/arbradar-live/polymarket-case.html</link>
+      <description>Delayed Polymarket CLOB repricing snapshot (15m delay). YES price shifted 0.175 -&gt; 0.305 (+13.00 pp). Top-of-book spread: 0.0100 | Liquidity: $77.9K | 24h volume: $84.7K | Captured: 2026-12-08 21:34:43 UTC | Delay: 15m. Free alerts: https://t.me/ArbRadarLive</description>
+      <guid isPermaLink="false">arbradar:POLY_5M_SPIKE:POLY_MKT:1475118:1796765684</guid>
+      <pubDate>Tue, 08 Dec 2026 21:34:43 GMT</pubDate>
+      <category>POLY_5M_SPIKE</category>
+    </item>
+    <item>
+      <title>Polymarket 5m Repricing +8.00 pp — AS Roma vs. Sporting CP — Draw (AS Roma vs. Sporting CP)</title>
+      <link>https://bang1217.github.io/arbradar-live/polymarket-case.html</link>
+      <description>Delayed Polymarket CLOB repricing snapshot (15m delay). YES price shifted 0.415 -&gt; 0.495 (+8.00 pp). Top-of-book spread: 0.0100 | Liquidity: $96.6K | 24h volume: $73.6K | Captured: 2026-12-08 21:34:43 UTC | Delay: 15m. Free alerts: https://t.me/ArbRadarLive</description>
+      <guid isPermaLink="false">arbradar:POLY_5M_SPIKE:POLY_MKT:1475121:1796765684</guid>
+      <pubDate>Tue, 08 Dec 2026 21:34:43 GMT</pubDate>
+      <category>POLY_5M_SPIKE</category>
+    </item>
+    <item>
+      <title>$FF/USDT Cross-Exchange Perp Spread +0.385% (BITGET vs BYBIT)</title>
+      <link>https://bang1217.github.io/arbradar-live/compare/bitget-vs-bybit/</link>
+      <description>Delayed cross-exchange perpetual spread snapshot (19m delay). Buy BITGET / Sell BYBIT on FF/USDT | Executable L1 book spread: +0.385% (Mark spread: 0.02%) | Funding rates: BITGET +0.00500% / 4h (+10.9% APR) vs BYBIT -0.00869% / 4h (-19.0% APR) | Min 24h liquidity: $4.56M | Captured: 2026-12-08 21:30:58 UTC | Delay: 19m. Free Telegram alerts: https://t.me/ArbRadarLive</description>
+      <guid isPermaLink="false">arbradar:PERP_CROSS_SPREAD:SYM:FF:1796765458</guid>
+      <pubDate>Tue, 08 Dec 2026 21:30:58 GMT</pubDate>
+      <category>PERP_CROSS_SPREAD</category>
+    </item>
+    <item>
+      <title>Polymarket 5m Repricing +36.40 pp — FC Bayern München vs. SK Slavia Praha — SK Slavia Praha</title>
+      <link>https://bang1217.github.io/arbradar-live/polymarket-case.html</link>
+      <description>Delayed Polymarket CLOB repricing snapshot (25m delay). YES price shifted 0.277 -&gt; 0.640 (+36.40 pp). Top-of-book spread: 0.0050 | Liquidity: $52.3K | 24h volume: $690.1K | Captured: 2026-12-08 21:24:43 UTC | Delay: 25m. Free alerts: https://t.me/ArbRadarLive</description>
+      <guid isPermaLink="false">arbradar:POLY_5M_SPIKE:POLY_MKT:1475118:1796765084</guid>
+      <pubDate>Tue, 08 Dec 2026 21:24:43 GMT</pubDate>
+      <category>POLY_5M_SPIKE</category>
+    </item>
+    <item>
+      <title>Polymarket 5m Repricing +25.00 pp — Manchester United FC vs. RB Leipzig - More Markets — O/U 2.5</title>
+      <link>https://bang1217.github.io/arbradar-live/polymarket-case.html</link>
+      <description>Delayed Polymarket CLOB repricing snapshot (25m delay). YES price shifted 0.475 -&gt; 0.725 (+25.00 pp). Top-of-book spread: 0.0100 | Liquidity: $83.0K | 24h volume: $173.5K | Captured: 2026-12-08 21:24:43 UTC | Delay: 25m. Free alerts: https://t.me/ArbRadarLive</description>
+      <guid isPermaLink="false">arbradar:POLY_5M_SPIKE:POLY_MKT:1475205:1796765084</guid>
+      <pubDate>Tue, 08 Dec 2026 21:24:43 GMT</pubDate>
+      <category>POLY_5M_SPIKE</category>
+    </item>
+    <item>
+      <title>Polymarket 5m Repricing +22.00 pp — FC Bayern München vs. SK Slavia Praha - More Markets — O/U 6.5</title>
+      <link>https://bang1217.github.io/arbradar-live/polymarket-case.html</link>
+      <description>Delayed Polymarket CLOB repricing snapshot (25m delay). YES price shifted 0.575 -&gt; 0.795 (+22.00 pp). Top-of-book spread: 0.0100 | Liquidity: $59.2K | 24h volume: $112.7K | Captured: 2026-12-08 21:24:43 UTC | Delay: 25m. Free alerts: https://t.me/ArbRadarLive</description>
+      <guid isPermaLink="false">arbradar:POLY_5M_SPIKE:POLY_MKT:1475204:1796765084</guid>
+      <pubDate>Tue, 08 Dec 2026 21:24:43 GMT</pubDate>
+      <category>POLY_5M_SPIKE</category>
+    </item>
+    <item>
+      <title>Polymarket 5m Repricing -10.50 pp — FC Barcelona vs. Manchester City FC - More Markets — O/U 2.5</title>
+      <link>https://bang1217.github.io/arbradar-live/polymarket-case.html</link>
+      <description>Delayed Polymarket CLOB repricing snapshot (25m delay). YES price shifted 0.460 -&gt; 0.355 (-10.50 pp). Top-of-book spread: 0.0300 | Liquidity: $51.4K | 24h volume: $130.9K | Captured: 2026-12-08 21:24:43 UTC | Delay: 25m. Free alerts: https://t.me/ArbRadarLive</description>
+      <guid isPermaLink="false">arbradar:POLY_5M_SPIKE:POLY_MKT:1475198:1796765084</guid>
+      <pubDate>Tue, 08 Dec 2026 21:24:43 GMT</pubDate>
+      <category>POLY_5M_SPIKE</category>
+    </item>
+    <item>
+      <title>Polymarket 5m Repricing -9.00 pp — Aston Villa FC vs. Paris Saint-Germain FC - More Markets — O/U 2.5</title>
+      <link>https://bang1217.github.io/arbradar-live/polymarket-case.html</link>
+      <description>Delayed Polymarket CLOB repricing snapshot (25m delay). YES price shifted 0.435 -&gt; 0.345 (-9.00 pp). Top-of-book spread: 0.0100 | Liquidity: $84.4K | 24h volume: $112.0K | Captured: 2026-12-08 21:24:43 UTC | Delay: 25m. Free alerts: https://t.me/ArbRadarLive</description>
+      <guid isPermaLink="false">arbradar:POLY_5M_SPIKE:POLY_MKT:1475200:1796765084</guid>
+      <pubDate>Tue, 08 Dec 2026 21:24:43 GMT</pubDate>
+      <category>POLY_5M_SPIKE</category>
+    </item>
+    <item>
       <title>$EVAA/USDT Cross-Exchange Perp Spread +0.679% (BYBIT vs BINGX)</title>
       <link>https://bang1217.github.io/arbradar-live/</link>
-      <description>Delayed cross-exchange perpetual spread snapshot (15m delay). Buy BYBIT / Sell BINGX on EVAA/USDT | Executable L1 book spread: +0.679% (Mark spread: 0.75%) | Funding rates: BYBIT +0.02860% / 4h (+62.6% APR) vs BINGX +0.11660% / 4h (+255.3% APR) | Min 24h liquidity: $4.99M | Captured: 2026-12-08 21:24:28 UTC | Delay: 15m. Free Telegram alerts: https://t.me/ArbRadarLive</description>
+      <description>Delayed cross-exchange perpetual spread snapshot (25m delay). Buy BYBIT / Sell BINGX on EVAA/USDT | Executable L1 book spread: +0.679% (Mark spread: 0.75%) | Funding rates: BYBIT +0.02860% / 4h (+62.6% APR) vs BINGX +0.11660% / 4h (+255.3% APR) | Min 24h liquidity: $4.99M | Captured: 2026-12-08 21:24:28 UTC | Delay: 25m. Free Telegram alerts: https://t.me/ArbRadarLive</description>
       <guid isPermaLink="false">arbradar:PERP_CROSS_SPREAD:SYM:EVAA:1796765068</guid>
       <pubDate>Tue, 08 Dec 2026 21:24:28 GMT</pubDate>
       <category>PERP_CROSS_SPREAD</category>
@@ -19,7 +99,7 @@
     <item>
       <title>$SAPIEN/USDT Extreme Perp Funding -523.0% APR on BITGET</title>
       <link>https://bang1217.github.io/arbradar-live/</link>
-      <description>Delayed extreme perpetual funding snapshot (21m delay) on BITGET for SAPIEN/USDT. Raw funding rate: -0.23880% / 4h | Annualized APR: -523.0% | 24h liquidity: $2.02M | Captured: 2026-12-08 21:18:28 UTC | Delay: 21m. Free alerts: https://t.me/ArbRadarLive</description>
+      <description>Delayed extreme perpetual funding snapshot (31m delay) on BITGET for SAPIEN/USDT. Raw funding rate: -0.23880% / 4h | Annualized APR: -523.0% | 24h liquidity: $2.02M | Captured: 2026-12-08 21:18:28 UTC | Delay: 31m. Free alerts: https://t.me/ArbRadarLive</description>
       <guid isPermaLink="false">arbradar:PERP_EXTREME_FUNDING:SYM:SAPIEN:1796764708</guid>
       <pubDate>Tue, 08 Dec 2026 21:18:28 GMT</pubDate>
       <category>PERP_EXTREME_FUNDING</category>
@@ -27,7 +107,7 @@
     <item>
       <title>Polymarket 5m Repricing -11.00 pp — AEK vs. Galatasaray SK — Draw (AEK vs. Galatasaray SK)</title>
       <link>https://bang1217.github.io/arbradar-live/polymarket-case.html</link>
-      <description>Delayed Polymarket CLOB repricing snapshot (25m delay). YES price shifted 0.325 -&gt; 0.215 (-11.00 pp). Top-of-book spread: 0.0100 | Liquidity: $172.3K | 24h volume: $69.9K | Captured: 2026-12-08 21:14:43 UTC | Delay: 25m. Free alerts: https://t.me/ArbRadarLive</description>
+      <description>Delayed Polymarket CLOB repricing snapshot (35m delay). YES price shifted 0.325 -&gt; 0.215 (-11.00 pp). Top-of-book spread: 0.0100 | Liquidity: $172.3K | 24h volume: $69.9K | Captured: 2026-12-08 21:14:43 UTC | Delay: 35m. Free alerts: https://t.me/ArbRadarLive</description>
       <guid isPermaLink="false">arbradar:POLY_5M_SPIKE:POLY_MKT:1475119:1796764483</guid>
       <pubDate>Tue, 08 Dec 2026 21:14:43 GMT</pubDate>
       <category>POLY_5M_SPIKE</category>
@@ -35,7 +115,7 @@
     <item>
       <title>Polymarket 5m Repricing -12.60 pp — FC Bayern München vs. SK Slavia Praha - More Markets — SK Slavia Praha (-1.5)</title>
       <link>https://bang1217.github.io/arbradar-live/polymarket-case.html</link>
-      <description>Delayed Polymarket CLOB repricing snapshot (30m delay). YES price shifted 0.190 -&gt; 0.064 (-12.60 pp). Top-of-book spread: 0.0130 | Liquidity: $40.3K | 24h volume: $66.8K | Captured: 2026-12-08 21:09:43 UTC | Delay: 30m. Free alerts: https://t.me/ArbRadarLive</description>
+      <description>Delayed Polymarket CLOB repricing snapshot (40m delay). YES price shifted 0.190 -&gt; 0.064 (-12.60 pp). Top-of-book spread: 0.0130 | Liquidity: $40.3K | 24h volume: $66.8K | Captured: 2026-12-08 21:09:43 UTC | Delay: 40m. Free alerts: https://t.me/ArbRadarLive</description>
       <guid isPermaLink="false">arbradar:POLY_5M_SPIKE:POLY_MKT:1475204:1796764184</guid>
       <pubDate>Tue, 08 Dec 2026 21:09:43 GMT</pubDate>
       <category>POLY_5M_SPIKE</category>
@@ -43,7 +123,7 @@
     <item>
       <title>Polymarket 5m Repricing -9.55 pp — Rio de Janeiro: Pedro Boscardin Dias vs Leonardo Storck</title>
       <link>https://bang1217.github.io/arbradar-live/polymarket-case.html</link>
-      <description>Delayed Polymarket CLOB repricing snapshot (30m delay). YES price shifted 0.721 -&gt; 0.625 (-9.55 pp). Top-of-book spread: 0.0070 | Liquidity: $80.8K | 24h volume: $86.0K | Captured: 2026-12-08 21:09:43 UTC | Delay: 30m. Free alerts: https://t.me/ArbRadarLive</description>
+      <description>Delayed Polymarket CLOB repricing snapshot (40m delay). YES price shifted 0.721 -&gt; 0.625 (-9.55 pp). Top-of-book spread: 0.0070 | Liquidity: $80.8K | 24h volume: $86.0K | Captured: 2026-12-08 21:09:43 UTC | Delay: 40m. Free alerts: https://t.me/ArbRadarLive</description>
       <guid isPermaLink="false">arbradar:POLY_5M_SPIKE:POLY_MKT:1514592:1796764184</guid>
       <pubDate>Tue, 08 Dec 2026 21:09:43 GMT</pubDate>
       <category>POLY_5M_SPIKE</category>
@@ -51,7 +131,7 @@
     <item>
       <title>Polymarket 5m Repricing -50.00 pp — Counter-Strike: Butterfly vs Donstu Esports (BO3) - CCT Europe Group Stage — Match Winner</title>
       <link>https://bang1217.github.io/arbradar-live/polymarket-case.html</link>
-      <description>Delayed Polymarket CLOB repricing snapshot (35m delay). YES price shifted 0.635 -&gt; 0.135 (-50.00 pp). Top-of-book spread: 0.0100 | Liquidity: $31.9K | 24h volume: $51.8K | Captured: 2026-12-08 21:04:45 UTC | Delay: 35m. Free alerts: https://t.me/ArbRadarLive</description>
+      <description>Delayed Polymarket CLOB repricing snapshot (45m delay). YES price shifted 0.635 -&gt; 0.135 (-50.00 pp). Top-of-book spread: 0.0100 | Liquidity: $31.9K | 24h volume: $51.8K | Captured: 2026-12-08 21:04:45 UTC | Delay: 45m. Free alerts: https://t.me/ArbRadarLive</description>
       <guid isPermaLink="false">arbradar:POLY_5M_SPIKE:POLY_MKT:1519654:1796763885</guid>
       <pubDate>Tue, 08 Dec 2026 21:04:45 GMT</pubDate>
       <category>POLY_5M_SPIKE</category>
@@ -59,7 +139,7 @@
     <item>
       <title>Polymarket 5m Repricing +28.00 pp — Blackburn Rovers FC vs. Norwich City FC - More Markets — O/U 2.5</title>
       <link>https://bang1217.github.io/arbradar-live/polymarket-case.html</link>
-      <description>Delayed Polymarket CLOB repricing snapshot (45m delay). YES price shifted 0.455 -&gt; 0.735 (+28.00 pp). Top-of-book spread: 0.0100 | Liquidity: $41.9K | 24h volume: $60.5K | Captured: 2026-12-08 20:54:43 UTC | Delay: 45m. Free alerts: https://t.me/ArbRadarLive</description>
+      <description>Delayed Polymarket CLOB repricing snapshot (55m delay). YES price shifted 0.455 -&gt; 0.735 (+28.00 pp). Top-of-book spread: 0.0100 | Liquidity: $41.9K | 24h volume: $60.5K | Captured: 2026-12-08 20:54:43 UTC | Delay: 55m. Free alerts: https://t.me/ArbRadarLive</description>
       <guid isPermaLink="false">arbradar:POLY_5M_SPIKE:POLY_MKT:1524711:1796763283</guid>
       <pubDate>Tue, 08 Dec 2026 20:54:43 GMT</pubDate>
       <category>POLY_5M_SPIKE</category>
@@ -67,7 +147,7 @@
     <item>
       <title>Polymarket 5m Repricing -22.00 pp — FC Bayern München vs. SK Slavia Praha — FC Bayern München</title>
       <link>https://bang1217.github.io/arbradar-live/polymarket-case.html</link>
-      <description>Delayed Polymarket CLOB repricing snapshot (55m delay). YES price shifted 0.795 -&gt; 0.575 (-22.00 pp). Top-of-book spread: 0.0100 | Liquidity: $152.3K | 24h volume: $1.07M | Captured: 2026-12-08 20:44:43 UTC | Delay: 55m. Free alerts: https://t.me/ArbRadarLive</description>
+      <description>Delayed Polymarket CLOB repricing snapshot (65m delay). YES price shifted 0.795 -&gt; 0.575 (-22.00 pp). Top-of-book spread: 0.0100 | Liquidity: $152.3K | 24h volume: $1.07M | Captured: 2026-12-08 20:44:43 UTC | Delay: 65m. Free alerts: https://t.me/ArbRadarLive</description>
       <guid isPermaLink="false">arbradar:POLY_5M_SPIKE:POLY_MKT:1475118:1796762683</guid>
       <pubDate>Tue, 08 Dec 2026 20:44:43 GMT</pubDate>
       <category>POLY_5M_SPIKE</category>
@@ -75,7 +155,7 @@
     <item>
       <title>Polymarket 5m Repricing -21.00 pp — FC Bayern München vs. SK Slavia Praha - More Markets — FC Bayern München (-1.5)</title>
       <link>https://bang1217.github.io/arbradar-live/polymarket-case.html</link>
-      <description>Delayed Polymarket CLOB repricing snapshot (55m delay). YES price shifted 0.535 -&gt; 0.325 (-21.00 pp). Top-of-book spread: 0.0100 | Liquidity: $76.9K | 24h volume: $58.9K | Captured: 2026-12-08 20:44:43 UTC | Delay: 55m. Free alerts: https://t.me/ArbRadarLive</description>
+      <description>Delayed Polymarket CLOB repricing snapshot (65m delay). YES price shifted 0.535 -&gt; 0.325 (-21.00 pp). Top-of-book spread: 0.0100 | Liquidity: $76.9K | 24h volume: $58.9K | Captured: 2026-12-08 20:44:43 UTC | Delay: 65m. Free alerts: https://t.me/ArbRadarLive</description>
       <guid isPermaLink="false">arbradar:POLY_5M_SPIKE:POLY_MKT:1475204:1796762683</guid>
       <pubDate>Tue, 08 Dec 2026 20:44:43 GMT</pubDate>
       <category>POLY_5M_SPIKE</category>
@@ -83,7 +163,7 @@
     <item>
       <title>Polymarket 5m Repricing -11.00 pp — Counter-Strike: Movistar KOI vs 33 (BO3) - ESL Challenger League Europe Cup #14 Playoffs — Match Winner</title>
       <link>https://bang1217.github.io/arbradar-live/polymarket-case.html</link>
-      <description>Delayed Polymarket CLOB repricing snapshot (55m delay). YES price shifted 0.395 -&gt; 0.285 (-11.00 pp). Top-of-book spread: 0.0100 | Liquidity: $31.4K | 24h volume: $50.2K | Captured: 2026-12-08 20:44:43 UTC | Delay: 55m. Free alerts: https://t.me/ArbRadarLive</description>
+      <description>Delayed Polymarket CLOB repricing snapshot (65m delay). YES price shifted 0.395 -&gt; 0.285 (-11.00 pp). Top-of-book spread: 0.0100 | Liquidity: $31.4K | 24h volume: $50.2K | Captured: 2026-12-08 20:44:43 UTC | Delay: 65m. Free alerts: https://t.me/ArbRadarLive</description>
       <guid isPermaLink="false">arbradar:POLY_5M_SPIKE:POLY_MKT:1529513:1796762683</guid>
       <pubDate>Tue, 08 Dec 2026 20:44:43 GMT</pubDate>
       <category>POLY_5M_SPIKE</category>
@@ -91,7 +171,7 @@
     <item>
       <title>Polymarket 5m Repricing -24.00 pp — AS Roma vs. Sporting CP — AS Roma</title>
       <link>https://bang1217.github.io/arbradar-live/polymarket-case.html</link>
-      <description>Delayed Polymarket CLOB repricing snapshot (60m delay). YES price shifted 0.605 -&gt; 0.365 (-24.00 pp). Top-of-book spread: 0.0100 | Liquidity: $86.6K | 24h volume: $872.1K | Captured: 2026-12-08 20:39:43 UTC | Delay: 60m. Free alerts: https://t.me/ArbRadarLive</description>
+      <description>Delayed Polymarket CLOB repricing snapshot (70m delay). YES price shifted 0.605 -&gt; 0.365 (-24.00 pp). Top-of-book spread: 0.0100 | Liquidity: $86.6K | 24h volume: $872.1K | Captured: 2026-12-08 20:39:43 UTC | Delay: 70m. Free alerts: https://t.me/ArbRadarLive</description>
       <guid isPermaLink="false">arbradar:POLY_5M_SPIKE:POLY_MKT:1475121:1796762384</guid>
       <pubDate>Tue, 08 Dec 2026 20:39:43 GMT</pubDate>
       <category>POLY_5M_SPIKE</category>
@@ -99,7 +179,7 @@
     <item>
       <title>Polymarket 5m Repricing -22.00 pp — Aston Villa FC vs. Paris Saint-Germain FC — Paris Saint-Germain FC</title>
       <link>https://bang1217.github.io/arbradar-live/polymarket-case.html</link>
-      <description>Delayed Polymarket CLOB repricing snapshot (60m delay). YES price shifted 0.475 -&gt; 0.255 (-22.00 pp). Top-of-book spread: 0.0100 | Liquidity: $165.5K | 24h volume: $1.42M | Captured: 2026-12-08 20:39:43 UTC | Delay: 60m. Free alerts: https://t.me/ArbRadarLive</description>
+      <description>Delayed Polymarket CLOB repricing snapshot (70m delay). YES price shifted 0.475 -&gt; 0.255 (-22.00 pp). Top-of-book spread: 0.0100 | Liquidity: $165.5K | 24h volume: $1.42M | Captured: 2026-12-08 20:39:43 UTC | Delay: 70m. Free alerts: https://t.me/ArbRadarLive</description>
       <guid isPermaLink="false">arbradar:POLY_5M_SPIKE:POLY_MKT:1475120:1796762384</guid>
       <pubDate>Tue, 08 Dec 2026 20:39:43 GMT</pubDate>
       <category>POLY_5M_SPIKE</category>
@@ -107,7 +187,7 @@
     <item>
       <title>Polymarket 5m Repricing +19.00 pp — FC Barcelona vs. Manchester City FC - More Markets — FC Barcelona (-1.5)</title>
       <link>https://bang1217.github.io/arbradar-live/polymarket-case.html</link>
-      <description>Delayed Polymarket CLOB repricing snapshot (60m delay). YES price shifted 0.225 -&gt; 0.415 (+19.00 pp). Top-of-book spread: 0.0100 | Liquidity: $94.8K | 24h volume: $631.0K | Captured: 2026-12-08 20:39:43 UTC | Delay: 60m. Free alerts: https://t.me/ArbRadarLive</description>
+      <description>Delayed Polymarket CLOB repricing snapshot (70m delay). YES price shifted 0.225 -&gt; 0.415 (+19.00 pp). Top-of-book spread: 0.0100 | Liquidity: $94.8K | 24h volume: $631.0K | Captured: 2026-12-08 20:39:43 UTC | Delay: 70m. Free alerts: https://t.me/ArbRadarLive</description>
       <guid isPermaLink="false">arbradar:POLY_5M_SPIKE:POLY_MKT:1475198:1796762384</guid>
       <pubDate>Tue, 08 Dec 2026 20:39:43 GMT</pubDate>
       <category>POLY_5M_SPIKE</category>
@@ -115,7 +195,7 @@
     <item>
       <title>Polymarket 5m Repricing +18.00 pp — Aston Villa FC vs. Paris Saint-Germain FC - More Markets — O/U 3.5</title>
       <link>https://bang1217.github.io/arbradar-live/polymarket-case.html</link>
-      <description>Delayed Polymarket CLOB repricing snapshot (60m delay). YES price shifted 0.245 -&gt; 0.425 (+18.00 pp). Top-of-book spread: 0.0100 | Liquidity: $51.8K | 24h volume: $145.2K | Captured: 2026-12-08 20:39:43 UTC | Delay: 60m. Free alerts: https://t.me/ArbRadarLive</description>
+      <description>Delayed Polymarket CLOB repricing snapshot (70m delay). YES price shifted 0.245 -&gt; 0.425 (+18.00 pp). Top-of-book spread: 0.0100 | Liquidity: $51.8K | 24h volume: $145.2K | Captured: 2026-12-08 20:39:43 UTC | Delay: 70m. Free alerts: https://t.me/ArbRadarLive</description>
       <guid isPermaLink="false">arbradar:POLY_5M_SPIKE:POLY_MKT:1475200:1796762384</guid>
       <pubDate>Tue, 08 Dec 2026 20:39:43 GMT</pubDate>
       <category>POLY_5M_SPIKE</category>
@@ -123,7 +203,7 @@
     <item>
       <title>Polymarket 5m Repricing -18.00 pp — Manchester United FC vs. RB Leipzig — RB Leipzig</title>
       <link>https://bang1217.github.io/arbradar-live/polymarket-case.html</link>
-      <description>Delayed Polymarket CLOB repricing snapshot (60m delay). YES price shifted 0.375 -&gt; 0.195 (-18.00 pp). Top-of-book spread: 0.0100 | Liquidity: $145.8K | 24h volume: $102.1K | Captured: 2026-12-08 20:39:43 UTC | Delay: 60m. Free alerts: https://t.me/ArbRadarLive</description>
+      <description>Delayed Polymarket CLOB repricing snapshot (70m delay). YES price shifted 0.375 -&gt; 0.195 (-18.00 pp). Top-of-book spread: 0.0100 | Liquidity: $145.8K | 24h volume: $102.1K | Captured: 2026-12-08 20:39:43 UTC | Delay: 70m. Free alerts: https://t.me/ArbRadarLive</description>
       <guid isPermaLink="false">arbradar:POLY_5M_SPIKE:POLY_MKT:1475117:1796762384</guid>
       <pubDate>Tue, 08 Dec 2026 20:39:43 GMT</pubDate>
       <category>POLY_5M_SPIKE</category>
@@ -131,7 +211,7 @@
     <item>
       <title>Polymarket 5m Repricing +16.00 pp — Manchester United FC vs. RB Leipzig - More Markets — O/U 3.5</title>
       <link>https://bang1217.github.io/arbradar-live/polymarket-case.html</link>
-      <description>Delayed Polymarket CLOB repricing snapshot (60m delay). YES price shifted 0.315 -&gt; 0.475 (+16.00 pp). Top-of-book spread: 0.0100 | Liquidity: $60.6K | 24h volume: $116.2K | Captured: 2026-12-08 20:39:43 UTC | Delay: 60m. Free alerts: https://t.me/ArbRadarLive</description>
+      <description>Delayed Polymarket CLOB repricing snapshot (70m delay). YES price shifted 0.315 -&gt; 0.475 (+16.00 pp). Top-of-book spread: 0.0100 | Liquidity: $60.6K | 24h volume: $116.2K | Captured: 2026-12-08 20:39:43 UTC | Delay: 70m. Free alerts: https://t.me/ArbRadarLive</description>
       <guid isPermaLink="false">arbradar:POLY_5M_SPIKE:POLY_MKT:1475205:1796762384</guid>
       <pubDate>Tue, 08 Dec 2026 20:39:43 GMT</pubDate>
       <category>POLY_5M_SPIKE</category>
@@ -139,7 +219,7 @@
     <item>
       <title>Polymarket 5m Repricing +21.00 pp — Manchester United FC vs. RB Leipzig — Manchester United FC</title>
       <link>https://bang1217.github.io/arbradar-live/polymarket-case.html</link>
-      <description>Delayed Polymarket CLOB repricing snapshot (65m delay). YES price shifted 0.365 -&gt; 0.575 (+21.00 pp). Top-of-book spread: 0.0300 | Liquidity: $66.1K | 24h volume: $247.9K | Captured: 2026-12-08 20:34:43 UTC | Delay: 65m. Free alerts: https://t.me/ArbRadarLive</description>
+      <description>Delayed Polymarket CLOB repricing snapshot (75m delay). YES price shifted 0.365 -&gt; 0.575 (+21.00 pp). Top-of-book spread: 0.0300 | Liquidity: $66.1K | 24h volume: $247.9K | Captured: 2026-12-08 20:34:43 UTC | Delay: 75m. Free alerts: https://t.me/ArbRadarLive</description>
       <guid isPermaLink="false">arbradar:POLY_5M_SPIKE:POLY_MKT:1475117:1796762083</guid>
       <pubDate>Tue, 08 Dec 2026 20:34:43 GMT</pubDate>
       <category>POLY_5M_SPIKE</category>
@@ -147,7 +227,7 @@
     <item>
       <title>Polymarket 5m Repricing +19.00 pp — FC Barcelona vs. Manchester City FC — FC Barcelona</title>
       <link>https://bang1217.github.io/arbradar-live/polymarket-case.html</link>
-      <description>Delayed Polymarket CLOB repricing snapshot (65m delay). YES price shifted 0.455 -&gt; 0.645 (+19.00 pp). Top-of-book spread: 0.0300 | Liquidity: $95.6K | 24h volume: $2.17M | Captured: 2026-12-08 20:34:43 UTC | Delay: 65m. Free alerts: https://t.me/ArbRadarLive</description>
+      <description>Delayed Polymarket CLOB repricing snapshot (75m delay). YES price shifted 0.455 -&gt; 0.645 (+19.00 pp). Top-of-book spread: 0.0300 | Liquidity: $95.6K | 24h volume: $2.17M | Captured: 2026-12-08 20:34:43 UTC | Delay: 75m. Free alerts: https://t.me/ArbRadarLive</description>
       <guid isPermaLink="false">arbradar:POLY_5M_SPIKE:POLY_MKT:1475122:1796762083</guid>
       <pubDate>Tue, 08 Dec 2026 20:34:43 GMT</pubDate>
       <category>POLY_5M_SPIKE</category>
@@ -155,7 +235,7 @@
     <item>
       <title>$ZETA/USDT +10115.2% Net Carry APR (Long BYBIT / Short BINGX)</title>
       <link>https://bang1217.github.io/arbradar-live/</link>
-      <description>Delayed perpetual funding spread snapshot (68m delay) on ZETA/USDT. Exchanges: Long BYBIT (-1.17123% / 1h, -10259.9% APR) vs Short BINGX (-0.06610% / 4h, -144.8% APR) | Net Carry APR: +10115.2% | Min 24h liquidity: $45.91M | Captured: 2026-12-08 20:30:58 UTC | Delay: 68m. Free Telegram alerts: https://t.me/ArbRadarLive</description>
+      <description>Delayed perpetual funding spread snapshot (79m delay) on ZETA/USDT. Exchanges: Long BYBIT (-1.17123% / 1h, -10259.9% APR) vs Short BINGX (-0.06610% / 4h, -144.8% APR) | Net Carry APR: +10115.2% | Min 24h liquidity: $45.91M | Captured: 2026-12-08 20:30:58 UTC | Delay: 79m. Free Telegram alerts: https://t.me/ArbRadarLive</description>
       <guid isPermaLink="false">arbradar:PERP_FUNDING_ARB:SYM:ZETA:1796761858</guid>
       <pubDate>Tue, 08 Dec 2026 20:30:58 GMT</pubDate>
       <category>PERP_FUNDING_ARB</category>
@@ -163,90 +243,10 @@
     <item>
       <title>Polymarket 5m Repricing +24.40 pp — Monastir 3: Daniel Jade vs Florian Broska</title>
       <link>https://bang1217.github.io/arbradar-live/polymarket-case.html</link>
-      <description>Delayed Polymarket CLOB repricing snapshot (69m delay). YES price shifted 0.239 -&gt; 0.483 (+24.40 pp). Top-of-book spread: 0.0010 | Liquidity: $153.2K | 24h volume: $68.1K | Captured: 2026-12-08 20:30:58 UTC | Delay: 69m. Free alerts: https://t.me/ArbRadarLive</description>
+      <description>Delayed Polymarket CLOB repricing snapshot (79m delay). YES price shifted 0.239 -&gt; 0.483 (+24.40 pp). Top-of-book spread: 0.0010 | Liquidity: $153.2K | 24h volume: $68.1K | Captured: 2026-12-08 20:30:58 UTC | Delay: 79m. Free alerts: https://t.me/ArbRadarLive</description>
       <guid isPermaLink="false">arbradar:POLY_5M_SPIKE:POLY_MKT:1523567:1796761858</guid>
       <pubDate>Tue, 08 Dec 2026 20:30:58 GMT</pubDate>
       <category>POLY_5M_SPIKE</category>
-    </item>
-    <item>
-      <title>Polymarket 5m Repricing -19.00 pp — AEK vs. Galatasaray SK — Galatasaray SK</title>
-      <link>https://bang1217.github.io/arbradar-live/polymarket-case.html</link>
-      <description>Delayed Polymarket CLOB repricing snapshot (70m delay). YES price shifted 0.355 -&gt; 0.165 (-19.00 pp). Top-of-book spread: 0.0100 | Liquidity: $131.1K | 24h volume: $81.3K | Captured: 2026-12-08 20:29:43 UTC | Delay: 70m. Free alerts: https://t.me/ArbRadarLive</description>
-      <guid isPermaLink="false">arbradar:POLY_5M_SPIKE:POLY_MKT:1475119:1796761784</guid>
-      <pubDate>Tue, 08 Dec 2026 20:29:43 GMT</pubDate>
-      <category>POLY_5M_SPIKE</category>
-    </item>
-    <item>
-      <title>Polymarket 5m Repricing +17.00 pp — FC Bayern München vs. SK Slavia Praha - More Markets — O/U 3.5</title>
-      <link>https://bang1217.github.io/arbradar-live/polymarket-case.html</link>
-      <description>Delayed Polymarket CLOB repricing snapshot (75m delay). YES price shifted 0.685 -&gt; 0.855 (+17.00 pp). Top-of-book spread: 0.0100 | Liquidity: $37.3K | 24h volume: $54.7K | Captured: 2026-12-08 20:24:43 UTC | Delay: 75m. Free alerts: https://t.me/ArbRadarLive</description>
-      <guid isPermaLink="false">arbradar:POLY_5M_SPIKE:POLY_MKT:1475204:1796761483</guid>
-      <pubDate>Tue, 08 Dec 2026 20:24:43 GMT</pubDate>
-      <category>POLY_5M_SPIKE</category>
-    </item>
-    <item>
-      <title>Polymarket 5m Repricing +9.00 pp — UC Sampdoria vs. Modena FC 2018 — UC Sampdoria</title>
-      <link>https://bang1217.github.io/arbradar-live/polymarket-case.html</link>
-      <description>Delayed Polymarket CLOB repricing snapshot (80m delay). YES price shifted 0.795 -&gt; 0.885 (+9.00 pp). Top-of-book spread: 0.0100 | Liquidity: $39.9K | 24h volume: $59.8K | Captured: 2026-12-08 20:19:43 UTC | Delay: 80m. Free alerts: https://t.me/ArbRadarLive</description>
-      <guid isPermaLink="false">arbradar:POLY_5M_SPIKE:POLY_MKT:1507521:1796761183</guid>
-      <pubDate>Tue, 08 Dec 2026 20:19:43 GMT</pubDate>
-      <category>POLY_5M_SPIKE</category>
-    </item>
-    <item>
-      <title>Polymarket Book Mispricing +3.00% — Manchester United FC vs. RB Leipzig</title>
-      <link>https://bang1217.github.io/arbradar-live/polymarket-case.html</link>
-      <description>Delayed Polymarket multi-outcome orderbook snapshot (85m delay) across 3 legs. Executable orderbook gap: +3.00% | 24h volume: $305.0K | Captured: 2026-12-08 20:14:43 UTC | Delay: 85m. Orderbook depth, slippage, and resolution rules apply. Free alerts: https://t.me/ArbRadarLive</description>
-      <guid isPermaLink="false">arbradar:POLY_SUM_DEV:POLY_EV:1475117:1796760883</guid>
-      <pubDate>Tue, 08 Dec 2026 20:14:43 GMT</pubDate>
-      <category>POLY_SUM_DEV</category>
-    </item>
-    <item>
-      <title>Polymarket 5m Repricing +13.50 pp — SSC Napoli vs. Club Brugge KV — SSC Napoli</title>
-      <link>https://bang1217.github.io/arbradar-live/polymarket-case.html</link>
-      <description>Delayed Polymarket CLOB repricing snapshot (85m delay). YES price shifted 0.590 -&gt; 0.725 (+13.50 pp). Top-of-book spread: 0.0100 | Liquidity: $137.8K | 24h volume: $369.5K | Captured: 2026-12-08 20:14:43 UTC | Delay: 85m. Free alerts: https://t.me/ArbRadarLive</description>
-      <guid isPermaLink="false">arbradar:POLY_5M_SPIKE:POLY_MKT:1475124:1796760883</guid>
-      <pubDate>Tue, 08 Dec 2026 20:14:43 GMT</pubDate>
-      <category>POLY_5M_SPIKE</category>
-    </item>
-    <item>
-      <title>Polymarket 5m Repricing -13.50 pp — AEK vs. Galatasaray SK — AEK</title>
-      <link>https://bang1217.github.io/arbradar-live/polymarket-case.html</link>
-      <description>Delayed Polymarket CLOB repricing snapshot (85m delay). YES price shifted 0.385 -&gt; 0.250 (-13.50 pp). Top-of-book spread: 0.0200 | Liquidity: $58.9K | 24h volume: $103.6K | Captured: 2026-12-08 20:14:43 UTC | Delay: 85m. Free alerts: https://t.me/ArbRadarLive</description>
-      <guid isPermaLink="false">arbradar:POLY_5M_SPIKE:POLY_MKT:1475119:1796760883</guid>
-      <pubDate>Tue, 08 Dec 2026 20:14:43 GMT</pubDate>
-      <category>POLY_5M_SPIKE</category>
-    </item>
-    <item>
-      <title>Polymarket 5m Repricing +13.00 pp — FC Bayern München vs. SK Slavia Praha - More Markets — FC Bayern München (-2.5)</title>
-      <link>https://bang1217.github.io/arbradar-live/polymarket-case.html</link>
-      <description>Delayed Polymarket CLOB repricing snapshot (90m delay). YES price shifted 0.515 -&gt; 0.645 (+13.00 pp). Top-of-book spread: 0.0100 | Liquidity: $92.6K | 24h volume: $220.9K | Captured: 2026-12-08 20:09:43 UTC | Delay: 90m. Free alerts: https://t.me/ArbRadarLive</description>
-      <guid isPermaLink="false">arbradar:POLY_5M_SPIKE:POLY_MKT:1475204:1796760583</guid>
-      <pubDate>Tue, 08 Dec 2026 20:09:43 GMT</pubDate>
-      <category>POLY_5M_SPIKE</category>
-    </item>
-    <item>
-      <title>Polymarket 5m Repricing +9.00 pp — FC Bayern München vs. SK Slavia Praha — FC Bayern München</title>
-      <link>https://bang1217.github.io/arbradar-live/polymarket-case.html</link>
-      <description>Delayed Polymarket CLOB repricing snapshot (90m delay). YES price shifted 0.855 -&gt; 0.945 (+9.00 pp). Top-of-book spread: 0.0100 | Liquidity: $258.6K | 24h volume: $845.8K | Captured: 2026-12-08 20:09:43 UTC | Delay: 90m. Free alerts: https://t.me/ArbRadarLive</description>
-      <guid isPermaLink="false">arbradar:POLY_5M_SPIKE:POLY_MKT:1475118:1796760583</guid>
-      <pubDate>Tue, 08 Dec 2026 20:09:43 GMT</pubDate>
-      <category>POLY_5M_SPIKE</category>
-    </item>
-    <item>
-      <title>Polymarket Book Mispricing +3.00% — FC Bayern München vs. SK Slavia Praha</title>
-      <link>https://bang1217.github.io/arbradar-live/polymarket-case.html</link>
-      <description>Delayed Polymarket multi-outcome orderbook snapshot (95m delay) across 3 legs. Executable orderbook gap: +3.00% | 24h volume: $1.02M | Captured: 2026-12-08 20:04:43 UTC | Delay: 95m. Orderbook depth, slippage, and resolution rules apply. Free alerts: https://t.me/ArbRadarLive</description>
-      <guid isPermaLink="false">arbradar:POLY_SUM_DEV:POLY_EV:1475118:1796760283</guid>
-      <pubDate>Tue, 08 Dec 2026 20:04:43 GMT</pubDate>
-      <category>POLY_SUM_DEV</category>
-    </item>
-    <item>
-      <title>$NATGAS/USDT Extreme Perp Funding -1095.0% APR on BITGET</title>
-      <link>https://bang1217.github.io/arbradar-live/</link>
-      <description>Delayed extreme perpetual funding snapshot (98m delay) on BITGET for NATGAS/USDT. Raw funding rate: -0.50000% / 4h | Annualized APR: -1095.0% | 24h liquidity: $8.77M | Captured: 2026-12-08 20:01:27 UTC | Delay: 98m. Free alerts: https://t.me/ArbRadarLive</description>
-      <guid isPermaLink="false">arbradar:PERP_EXTREME_FUNDING:SYM:NATGAS:1796760088</guid>
-      <pubDate>Tue, 08 Dec 2026 20:01:27 GMT</pubDate>
-      <category>PERP_EXTREME_FUNDING</category>
     </item>
   </channel>
 </rss>
