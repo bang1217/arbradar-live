@@ -5,13 +5,13 @@
     <link>https://bang1217.github.io/arbradar-live/</link>
     <description>Public 15m+ delayed institutional crypto perpetual funding rate spreads ($2M+ 24h liquidity gate) and Polymarket orderbook telemetry across Hyperliquid, Bybit, Bitget, BloFin, BingX, and Polymarket.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 04:41:35 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 04:51:49 GMT</lastBuildDate>
     <ttl>10</ttl>
     <atom:link href="https://bang1217.github.io/arbradar-live/funding.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>$PUFFER/USDT Extreme Perp Funding -1865.5% APR on BYBIT</title>
       <link>https://bang1217.github.io/arbradar-live/</link>
-      <description>Delayed extreme perpetual funding snapshot (31m delay) on BYBIT for PUFFER/USDT. Raw funding rate: -1.70364% / 8h | Annualized APR: -1865.5% | 24h liquidity: $2.00M | Captured: 2026-12-09 04:11:04 UTC | Delay: 31m. Free alerts: https://t.me/ArbRadarLive</description>
+      <description>Delayed extreme perpetual funding snapshot (41m delay) on BYBIT for PUFFER/USDT. Raw funding rate: -1.70364% / 8h | Annualized APR: -1865.5% | 24h liquidity: $2.00M | Captured: 2026-12-09 04:11:04 UTC | Delay: 41m. Free alerts: https://t.me/ArbRadarLive</description>
       <guid isPermaLink="false">arbradar:PERP_EXTREME_FUNDING:SYM:PUFFER:1796789464</guid>
       <pubDate>Wed, 09 Dec 2026 04:11:04 GMT</pubDate>
       <category>PERP_EXTREME_FUNDING</category>
@@ -19,7 +19,7 @@
     <item>
       <title>$MARSCOIN/USDT +226.6% Net Carry APR (Long BITGET / Short BYBIT)</title>
       <link>https://bang1217.github.io/arbradar-live/compare/bitget-vs-bybit/</link>
-      <description>Delayed perpetual funding spread snapshot (39m delay) on MARSCOIN/USDT. Exchanges: Long BITGET (+0.00500% / 4h, +10.9% APR) vs Short BYBIT (+0.10845% / 4h, +237.5% APR) | Net Carry APR: +226.6% | Min 24h liquidity: $2.57M | Captured: 2026-12-09 04:02:19 UTC | Delay: 39m. Free Telegram alerts: https://t.me/ArbRadarLive</description>
+      <description>Delayed perpetual funding spread snapshot (50m delay) on MARSCOIN/USDT. Exchanges: Long BITGET (+0.00500% / 4h, +10.9% APR) vs Short BYBIT (+0.10845% / 4h, +237.5% APR) | Net Carry APR: +226.6% | Min 24h liquidity: $2.57M | Captured: 2026-12-09 04:02:19 UTC | Delay: 50m. Free Telegram alerts: https://t.me/ArbRadarLive</description>
       <guid isPermaLink="false">arbradar:PERP_FUNDING_ARB:SYM:MARSCOIN:1796788939</guid>
       <pubDate>Wed, 09 Dec 2026 04:02:19 GMT</pubDate>
       <category>PERP_FUNDING_ARB</category>
@@ -27,7 +27,7 @@
     <item>
       <title>$LPT/USDT +198.3% Net Carry APR (Long BYBIT / Short BITGET)</title>
       <link>https://bang1217.github.io/arbradar-live/compare/bitget-vs-bybit/</link>
-      <description>Delayed perpetual funding spread snapshot (39m delay) on LPT/USDT. Exchanges: Long BYBIT (-0.10086% / 4h, -220.9% APR) vs Short BITGET (-0.01030% / 4h, -22.6% APR) | Net Carry APR: +198.3% | Min 24h liquidity: $2.26M | Captured: 2026-12-09 04:02:19 UTC | Delay: 39m. Free Telegram alerts: https://t.me/ArbRadarLive</description>
+      <description>Delayed perpetual funding spread snapshot (50m delay) on LPT/USDT. Exchanges: Long BYBIT (-0.10086% / 4h, -220.9% APR) vs Short BITGET (-0.01030% / 4h, -22.6% APR) | Net Carry APR: +198.3% | Min 24h liquidity: $2.26M | Captured: 2026-12-09 04:02:19 UTC | Delay: 50m. Free Telegram alerts: https://t.me/ArbRadarLive</description>
       <guid isPermaLink="false">arbradar:PERP_FUNDING_ARB:SYM:LPT:1796788939</guid>
       <pubDate>Wed, 09 Dec 2026 04:02:19 GMT</pubDate>
       <category>PERP_FUNDING_ARB</category>
@@ -35,7 +35,7 @@
     <item>
       <title>$ZETA/USDT +17265.8% Net Carry APR (Long BYBIT / Short HYPERLIQUID)</title>
       <link>https://bang1217.github.io/arbradar-live/</link>
-      <description>Delayed perpetual funding spread snapshot (40m delay) on ZETA/USDT. Exchanges: Long BYBIT (-2.00000% / 1h, -17520.0% APR) vs Short HYPERLIQUID (-0.02902% / 1h, -254.2% APR) | Net Carry APR: +17265.8% | Min 24h liquidity: $5.59M | Captured: 2026-12-09 04:01:19 UTC | Delay: 40m. Free Telegram alerts: https://t.me/ArbRadarLive</description>
+      <description>Delayed perpetual funding spread snapshot (51m delay) on ZETA/USDT. Exchanges: Long BYBIT (-2.00000% / 1h, -17520.0% APR) vs Short HYPERLIQUID (-0.02902% / 1h, -254.2% APR) | Net Carry APR: +17265.8% | Min 24h liquidity: $5.59M | Captured: 2026-12-09 04:01:19 UTC | Delay: 51m. Free Telegram alerts: https://t.me/ArbRadarLive</description>
       <guid isPermaLink="false">arbradar:PERP_FUNDING_ARB:SYM:ZETA:1796788879</guid>
       <pubDate>Wed, 09 Dec 2026 04:01:19 GMT</pubDate>
       <category>PERP_FUNDING_ARB</category>
@@ -43,7 +43,7 @@
     <item>
       <title>$EDEN/USDT +152.1% Net Carry APR (Long BYBIT / Short BLOFIN)</title>
       <link>https://bang1217.github.io/arbradar-live/compare/blofin-vs-bybit/</link>
-      <description>Delayed perpetual funding spread snapshot (40m delay) on EDEN/USDT. Exchanges: Long BYBIT (-0.07217% / 4h, -158.0% APR) vs Short BLOFIN (-0.00272% / 4h, -6.0% APR) | Net Carry APR: +152.1% | Min 24h liquidity: $2.36M | Captured: 2026-12-09 04:01:19 UTC | Delay: 40m. Free Telegram alerts: https://t.me/ArbRadarLive</description>
+      <description>Delayed perpetual funding spread snapshot (51m delay) on EDEN/USDT. Exchanges: Long BYBIT (-0.07217% / 4h, -158.0% APR) vs Short BLOFIN (-0.00272% / 4h, -6.0% APR) | Net Carry APR: +152.1% | Min 24h liquidity: $2.36M | Captured: 2026-12-09 04:01:19 UTC | Delay: 51m. Free Telegram alerts: https://t.me/ArbRadarLive</description>
       <guid isPermaLink="false">arbradar:PERP_FUNDING_ARB:SYM:EDEN:1796788879</guid>
       <pubDate>Wed, 09 Dec 2026 04:01:19 GMT</pubDate>
       <category>PERP_FUNDING_ARB</category>
@@ -51,7 +51,7 @@
     <item>
       <title>$EVAA/USDT +328.1% Net Carry APR (Long BYBIT / Short BITGET)</title>
       <link>https://bang1217.github.io/arbradar-live/compare/bitget-vs-bybit/</link>
-      <description>Delayed perpetual funding spread snapshot (41m delay) on EVAA/USDT. Exchanges: Long BYBIT (+0.00500% / 4h, +10.9% APR) vs Short BITGET (+0.15480% / 4h, +339.0% APR) | Net Carry APR: +328.1% | Min 24h liquidity: $4.80M | Captured: 2026-12-09 04:00:19 UTC | Delay: 41m. Free Telegram alerts: https://t.me/ArbRadarLive</description>
+      <description>Delayed perpetual funding spread snapshot (52m delay) on EVAA/USDT. Exchanges: Long BYBIT (+0.00500% / 4h, +10.9% APR) vs Short BITGET (+0.15480% / 4h, +339.0% APR) | Net Carry APR: +328.1% | Min 24h liquidity: $4.80M | Captured: 2026-12-09 04:00:19 UTC | Delay: 52m. Free Telegram alerts: https://t.me/ArbRadarLive</description>
       <guid isPermaLink="false">arbradar:PERP_FUNDING_ARB:SYM:EVAA:1796788819</guid>
       <pubDate>Wed, 09 Dec 2026 04:00:19 GMT</pubDate>
       <category>PERP_FUNDING_ARB</category>
@@ -59,7 +59,7 @@
     <item>
       <title>$BTW/USDT +325.9% Net Carry APR (Long BINGX / Short BYBIT)</title>
       <link>https://bang1217.github.io/arbradar-live/</link>
-      <description>Delayed perpetual funding spread snapshot (41m delay) on BTW/USDT. Exchanges: Long BINGX (-0.14380% / 4h, -314.9% APR) vs Short BYBIT (+0.00500% / 4h, +10.9% APR) | Net Carry APR: +325.9% | Min 24h liquidity: $4.95M | Captured: 2026-12-09 04:00:19 UTC | Delay: 41m. Free Telegram alerts: https://t.me/ArbRadarLive</description>
+      <description>Delayed perpetual funding spread snapshot (52m delay) on BTW/USDT. Exchanges: Long BINGX (-0.14380% / 4h, -314.9% APR) vs Short BYBIT (+0.00500% / 4h, +10.9% APR) | Net Carry APR: +325.9% | Min 24h liquidity: $4.95M | Captured: 2026-12-09 04:00:19 UTC | Delay: 52m. Free Telegram alerts: https://t.me/ArbRadarLive</description>
       <guid isPermaLink="false">arbradar:PERP_FUNDING_ARB:SYM:BTW:1796788819</guid>
       <pubDate>Wed, 09 Dec 2026 04:00:19 GMT</pubDate>
       <category>PERP_FUNDING_ARB</category>
@@ -67,7 +67,7 @@
     <item>
       <title>Polymarket 5m Repricing +11.00 pp — Spurs vs. Grizzlies — Spread -8.5</title>
       <link>https://bang1217.github.io/arbradar-live/polymarket-case.html</link>
-      <description>Delayed Polymarket CLOB repricing snapshot (60m delay). YES price shifted 0.615 -&gt; 0.725 (+11.00 pp). Top-of-book spread: 0.0100 | Liquidity: $45.0K | 24h volume: $119.7K | Captured: 2026-12-09 03:42:04 UTC | Delay: 60m. Free alerts: https://t.me/ArbRadarLive</description>
+      <description>Delayed Polymarket CLOB repricing snapshot (70m delay). YES price shifted 0.615 -&gt; 0.725 (+11.00 pp). Top-of-book spread: 0.0100 | Liquidity: $45.0K | 24h volume: $119.7K | Captured: 2026-12-09 03:42:04 UTC | Delay: 70m. Free alerts: https://t.me/ArbRadarLive</description>
       <guid isPermaLink="false">arbradar:POLY_5M_SPIKE:POLY_MKT:1515630:1796787724</guid>
       <pubDate>Wed, 09 Dec 2026 03:42:04 GMT</pubDate>
       <category>POLY_5M_SPIKE</category>
@@ -75,7 +75,7 @@
     <item>
       <title>$AXIS/USDT Extreme Perp Funding -1846.0% APR on BYBIT</title>
       <link>https://bang1217.github.io/arbradar-live/</link>
-      <description>Delayed extreme perpetual funding snapshot (60m delay) on BYBIT for AXIS/USDT. Raw funding rate: -0.84291% / 4h | Annualized APR: -1846.0% | 24h liquidity: $3.63M | Captured: 2026-12-09 03:41:33 UTC | Delay: 60m. Free alerts: https://t.me/ArbRadarLive</description>
+      <description>Delayed extreme perpetual funding snapshot (70m delay) on BYBIT for AXIS/USDT. Raw funding rate: -0.84291% / 4h | Annualized APR: -1846.0% | 24h liquidity: $3.63M | Captured: 2026-12-09 03:41:33 UTC | Delay: 70m. Free alerts: https://t.me/ArbRadarLive</description>
       <guid isPermaLink="false">arbradar:PERP_EXTREME_FUNDING:SYM:AXIS:1796787694</guid>
       <pubDate>Wed, 09 Dec 2026 03:41:33 GMT</pubDate>
       <category>PERP_EXTREME_FUNDING</category>
@@ -83,7 +83,7 @@
     <item>
       <title>$FIGHT/USDT Cross-Exchange Perp Spread +0.411% (BITGET vs BYBIT)</title>
       <link>https://bang1217.github.io/arbradar-live/compare/bitget-vs-bybit/</link>
-      <description>Delayed cross-exchange perpetual spread snapshot (60m delay). Buy BITGET / Sell BYBIT on FIGHT/USDT | Executable L1 book spread: +0.411% (Mark spread: 0.04%) | Funding rates: BITGET +0.00500% / 4h (+10.9% APR) vs BYBIT +0.00294% / 4h (+6.4% APR) | Min 24h liquidity: $5.06M | Captured: 2026-12-09 03:41:19 UTC | Delay: 60m. Free Telegram alerts: https://t.me/ArbRadarLive</description>
+      <description>Delayed cross-exchange perpetual spread snapshot (71m delay). Buy BITGET / Sell BYBIT on FIGHT/USDT | Executable L1 book spread: +0.411% (Mark spread: 0.04%) | Funding rates: BITGET +0.00500% / 4h (+10.9% APR) vs BYBIT +0.00294% / 4h (+6.4% APR) | Min 24h liquidity: $5.06M | Captured: 2026-12-09 03:41:19 UTC | Delay: 71m. Free Telegram alerts: https://t.me/ArbRadarLive</description>
       <guid isPermaLink="false">arbradar:PERP_CROSS_SPREAD:SYM:FIGHT:1796787679</guid>
       <pubDate>Wed, 09 Dec 2026 03:41:19 GMT</pubDate>
       <category>PERP_CROSS_SPREAD</category>
@@ -91,7 +91,7 @@
     <item>
       <title>$ZETA/USDT Cross-Exchange Perp Spread +6.827% (BITGET vs BYBIT)</title>
       <link>https://bang1217.github.io/arbradar-live/compare/bitget-vs-bybit/</link>
-      <description>Delayed cross-exchange perpetual spread snapshot (61m delay). Buy BITGET / Sell BYBIT on ZETA/USDT | Executable L1 book spread: +6.827% (Mark spread: 6.76%) | Funding rates: BITGET -0.33080% / 1h (-2897.8% APR) vs BYBIT -0.86011% / 1h (-7534.6% APR) | Min 24h liquidity: $158.72M | Captured: 2026-12-09 03:40:33 UTC | Delay: 61m. Free Telegram alerts: https://t.me/ArbRadarLive</description>
+      <description>Delayed cross-exchange perpetual spread snapshot (71m delay). Buy BITGET / Sell BYBIT on ZETA/USDT | Executable L1 book spread: +6.827% (Mark spread: 6.76%) | Funding rates: BITGET -0.33080% / 1h (-2897.8% APR) vs BYBIT -0.86011% / 1h (-7534.6% APR) | Min 24h liquidity: $158.72M | Captured: 2026-12-09 03:40:33 UTC | Delay: 71m. Free Telegram alerts: https://t.me/ArbRadarLive</description>
       <guid isPermaLink="false">arbradar:PERP_CROSS_SPREAD:SYM:ZETA:1796787634</guid>
       <pubDate>Wed, 09 Dec 2026 03:40:33 GMT</pubDate>
       <category>PERP_CROSS_SPREAD</category>
@@ -99,7 +99,7 @@
     <item>
       <title>Polymarket 5m Repricing +11.00 pp — Purdue Boilermakers vs. Wisconsin Badgers</title>
       <link>https://bang1217.github.io/arbradar-live/polymarket-case.html</link>
-      <description>Delayed Polymarket CLOB repricing snapshot (65m delay). YES price shifted 0.615 -&gt; 0.725 (+11.00 pp). Top-of-book spread: 0.0100 | Liquidity: $56.3K | 24h volume: $71.3K | Captured: 2026-12-09 03:37:04 UTC | Delay: 65m. Free alerts: https://t.me/ArbRadarLive</description>
+      <description>Delayed Polymarket CLOB repricing snapshot (75m delay). YES price shifted 0.615 -&gt; 0.725 (+11.00 pp). Top-of-book spread: 0.0100 | Liquidity: $56.3K | 24h volume: $71.3K | Captured: 2026-12-09 03:37:04 UTC | Delay: 75m. Free alerts: https://t.me/ArbRadarLive</description>
       <guid isPermaLink="false">arbradar:POLY_5M_SPIKE:POLY_MKT:1451267:1796787424</guid>
       <pubDate>Wed, 09 Dec 2026 03:37:04 GMT</pubDate>
       <category>POLY_5M_SPIKE</category>
@@ -107,7 +107,7 @@
     <item>
       <title>$BTW/USDT Cross-Exchange Perp Spread +0.443% (BITGET vs BYBIT)</title>
       <link>https://bang1217.github.io/arbradar-live/compare/bitget-vs-bybit/</link>
-      <description>Delayed cross-exchange perpetual spread snapshot (73m delay). Buy BITGET / Sell BYBIT on BTW/USDT | Executable L1 book spread: +0.443% (Mark spread: 0.40%) | Funding rates: BITGET -0.09180% / 4h (-201.0% APR) vs BYBIT -0.14443% / 4h (-316.3% APR) | Min 24h liquidity: $7.96M | Captured: 2026-12-09 03:28:48 UTC | Delay: 73m. Free Telegram alerts: https://t.me/ArbRadarLive</description>
+      <description>Delayed cross-exchange perpetual spread snapshot (83m delay). Buy BITGET / Sell BYBIT on BTW/USDT | Executable L1 book spread: +0.443% (Mark spread: 0.40%) | Funding rates: BITGET -0.09180% / 4h (-201.0% APR) vs BYBIT -0.14443% / 4h (-316.3% APR) | Min 24h liquidity: $7.96M | Captured: 2026-12-09 03:28:48 UTC | Delay: 83m. Free Telegram alerts: https://t.me/ArbRadarLive</description>
       <guid isPermaLink="false">arbradar:PERP_CROSS_SPREAD:SYM:BTW:1796786929</guid>
       <pubDate>Wed, 09 Dec 2026 03:28:48 GMT</pubDate>
       <category>PERP_CROSS_SPREAD</category>
@@ -115,7 +115,7 @@
     <item>
       <title>$EVAA/USDT Cross-Exchange Perp Spread +0.838% (BYBIT vs BINGX)</title>
       <link>https://bang1217.github.io/arbradar-live/</link>
-      <description>Delayed cross-exchange perpetual spread snapshot (77m delay). Buy BYBIT / Sell BINGX on EVAA/USDT | Executable L1 book spread: +0.838% (Mark spread: 0.95%) | Funding rates: BYBIT +0.03840% / 4h (+84.1% APR) vs BINGX +0.13580% / 4h (+297.4% APR) | Min 24h liquidity: $4.19M | Captured: 2026-12-09 03:24:35 UTC | Delay: 77m. Free Telegram alerts: https://t.me/ArbRadarLive</description>
+      <description>Delayed cross-exchange perpetual spread snapshot (87m delay). Buy BYBIT / Sell BINGX on EVAA/USDT | Executable L1 book spread: +0.838% (Mark spread: 0.95%) | Funding rates: BYBIT +0.03840% / 4h (+84.1% APR) vs BINGX +0.13580% / 4h (+297.4% APR) | Min 24h liquidity: $4.19M | Captured: 2026-12-09 03:24:35 UTC | Delay: 87m. Free Telegram alerts: https://t.me/ArbRadarLive</description>
       <guid isPermaLink="false">arbradar:PERP_CROSS_SPREAD:SYM:EVAA:1796786675</guid>
       <pubDate>Wed, 09 Dec 2026 03:24:35 GMT</pubDate>
       <category>PERP_CROSS_SPREAD</category>
@@ -123,7 +123,7 @@
     <item>
       <title>Polymarket 5m Repricing +15.00 pp — Kraken vs. Sharks</title>
       <link>https://bang1217.github.io/arbradar-live/polymarket-case.html</link>
-      <description>Delayed Polymarket CLOB repricing snapshot (85m delay). YES price shifted 0.405 -&gt; 0.555 (+15.00 pp). Top-of-book spread: 0.0100 | Liquidity: $60.5K | 24h volume: $300.0K | Captured: 2026-12-09 03:16:49 UTC | Delay: 85m. Free alerts: https://t.me/ArbRadarLive</description>
+      <description>Delayed Polymarket CLOB repricing snapshot (95m delay). YES price shifted 0.405 -&gt; 0.555 (+15.00 pp). Top-of-book spread: 0.0100 | Liquidity: $60.5K | 24h volume: $300.0K | Captured: 2026-12-09 03:16:49 UTC | Delay: 95m. Free alerts: https://t.me/ArbRadarLive</description>
       <guid isPermaLink="false">arbradar:POLY_5M_SPIKE:POLY_MKT:1365068:1796786209</guid>
       <pubDate>Wed, 09 Dec 2026 03:16:49 GMT</pubDate>
       <category>POLY_5M_SPIKE</category>
@@ -131,7 +131,7 @@
     <item>
       <title>$NMR/USDT Cross-Exchange Perp Spread +0.740% (BYBIT vs BITGET)</title>
       <link>https://bang1217.github.io/arbradar-live/compare/bitget-vs-bybit/</link>
-      <description>Delayed cross-exchange perpetual spread snapshot (87m delay). Buy BYBIT / Sell BITGET on NMR/USDT | Executable L1 book spread: +0.740% (Mark spread: 0.82%) | Funding rates: BYBIT -0.47887% / 1h (-4194.9% APR) vs BITGET -1.86890% / 4h (-4092.9% APR) | Min 24h liquidity: $11.34M | Captured: 2026-12-09 03:14:48 UTC | Delay: 87m. Free Telegram alerts: https://t.me/ArbRadarLive</description>
+      <description>Delayed cross-exchange perpetual spread snapshot (97m delay). Buy BYBIT / Sell BITGET on NMR/USDT | Executable L1 book spread: +0.740% (Mark spread: 0.82%) | Funding rates: BYBIT -0.47887% / 1h (-4194.9% APR) vs BITGET -1.86890% / 4h (-4092.9% APR) | Min 24h liquidity: $11.34M | Captured: 2026-12-09 03:14:48 UTC | Delay: 97m. Free Telegram alerts: https://t.me/ArbRadarLive</description>
       <guid isPermaLink="false">arbradar:PERP_CROSS_SPREAD:SYM:NMR:1796786089</guid>
       <pubDate>Wed, 09 Dec 2026 03:14:48 GMT</pubDate>
       <category>PERP_CROSS_SPREAD</category>
@@ -139,7 +139,7 @@
     <item>
       <title>Polymarket 5m Repricing -11.50 pp — Spurs vs. Grizzlies — O/U 216.5</title>
       <link>https://bang1217.github.io/arbradar-live/polymarket-case.html</link>
-      <description>Delayed Polymarket CLOB repricing snapshot (95m delay). YES price shifted 0.455 -&gt; 0.340 (-11.50 pp). Top-of-book spread: 0.0200 | Liquidity: $46.2K | 24h volume: $128.1K | Captured: 2026-12-09 03:06:49 UTC | Delay: 95m. Free alerts: https://t.me/ArbRadarLive</description>
+      <description>Delayed Polymarket CLOB repricing snapshot (105m delay). YES price shifted 0.455 -&gt; 0.340 (-11.50 pp). Top-of-book spread: 0.0200 | Liquidity: $46.2K | 24h volume: $128.1K | Captured: 2026-12-09 03:06:49 UTC | Delay: 105m. Free alerts: https://t.me/ArbRadarLive</description>
       <guid isPermaLink="false">arbradar:POLY_5M_SPIKE:POLY_MKT:1515630:1796785609</guid>
       <pubDate>Wed, 09 Dec 2026 03:06:49 GMT</pubDate>
       <category>POLY_5M_SPIKE</category>
@@ -147,7 +147,7 @@
     <item>
       <title>Polymarket 5m Repricing +15.00 pp — Counter-Strike: Voca vs LAG Gaming (BO3) - ESL Challenger League North America Cup #4 Playoffs — Match Winner</title>
       <link>https://bang1217.github.io/arbradar-live/polymarket-case.html</link>
-      <description>Delayed Polymarket CLOB repricing snapshot (100m delay). YES price shifted 0.775 -&gt; 0.925 (+15.00 pp). Top-of-book spread: 0.0100 | Liquidity: $62.6K | 24h volume: $101.0K | Captured: 2026-12-09 03:01:48 UTC | Delay: 100m. Free alerts: https://t.me/ArbRadarLive</description>
+      <description>Delayed Polymarket CLOB repricing snapshot (110m delay). YES price shifted 0.775 -&gt; 0.925 (+15.00 pp). Top-of-book spread: 0.0100 | Liquidity: $62.6K | 24h volume: $101.0K | Captured: 2026-12-09 03:01:48 UTC | Delay: 110m. Free alerts: https://t.me/ArbRadarLive</description>
       <guid isPermaLink="false">arbradar:POLY_5M_SPIKE:POLY_MKT:1521006:1796785309</guid>
       <pubDate>Wed, 09 Dec 2026 03:01:48 GMT</pubDate>
       <category>POLY_5M_SPIKE</category>
@@ -155,7 +155,7 @@
     <item>
       <title>$NMR/USDT +4170.4% Net Carry APR (Long BITGET / Short BYBIT)</title>
       <link>https://bang1217.github.io/arbradar-live/compare/bitget-vs-bybit/</link>
-      <description>Delayed perpetual funding spread snapshot (101m delay) on NMR/USDT. Exchanges: Long BITGET (-1.89930% / 4h, -4159.5% APR) vs Short BYBIT (+0.00125% / 1h, +10.9% APR) | Net Carry APR: +4170.4% | Min 24h liquidity: $11.26M | Captured: 2026-12-09 03:00:33 UTC | Delay: 101m. Free Telegram alerts: https://t.me/ArbRadarLive</description>
+      <description>Delayed perpetual funding spread snapshot (111m delay) on NMR/USDT. Exchanges: Long BITGET (-1.89930% / 4h, -4159.5% APR) vs Short BYBIT (+0.00125% / 1h, +10.9% APR) | Net Carry APR: +4170.4% | Min 24h liquidity: $11.26M | Captured: 2026-12-09 03:00:33 UTC | Delay: 111m. Free Telegram alerts: https://t.me/ArbRadarLive</description>
       <guid isPermaLink="false">arbradar:PERP_FUNDING_ARB:SYM:NMR:1796785234</guid>
       <pubDate>Wed, 09 Dec 2026 03:00:33 GMT</pubDate>
       <category>PERP_FUNDING_ARB</category>
@@ -163,7 +163,7 @@
     <item>
       <title>$POWER/USDT Cross-Exchange Perp Spread +0.350% (BINGX vs BITGET)</title>
       <link>https://bang1217.github.io/arbradar-live/</link>
-      <description>Delayed cross-exchange perpetual spread snapshot (101m delay). Buy BINGX / Sell BITGET on POWER/USDT | Executable L1 book spread: +0.350% (Mark spread: 0.76%) | Funding rates: BINGX +0.04880% / 4h (+106.9% APR) vs BITGET +0.02900% / 4h (+63.5% APR) | Min 24h liquidity: $4.70M | Captured: 2026-12-09 03:00:33 UTC | Delay: 101m. Free Telegram alerts: https://t.me/ArbRadarLive</description>
+      <description>Delayed cross-exchange perpetual spread snapshot (111m delay). Buy BINGX / Sell BITGET on POWER/USDT | Executable L1 book spread: +0.350% (Mark spread: 0.76%) | Funding rates: BINGX +0.04880% / 4h (+106.9% APR) vs BITGET +0.02900% / 4h (+63.5% APR) | Min 24h liquidity: $4.70M | Captured: 2026-12-09 03:00:33 UTC | Delay: 111m. Free Telegram alerts: https://t.me/ArbRadarLive</description>
       <guid isPermaLink="false">arbradar:PERP_CROSS_SPREAD:SYM:POWER:1796785234</guid>
       <pubDate>Wed, 09 Dec 2026 03:00:33 GMT</pubDate>
       <category>PERP_CROSS_SPREAD</category>
@@ -171,7 +171,7 @@
     <item>
       <title>$APE/USDT +406.2% Net Carry APR (Long HYPERLIQUID / Short BITGET)</title>
       <link>https://bang1217.github.io/arbradar-live/</link>
-      <description>Delayed perpetual funding spread snapshot (101m delay) on APE/USDT. Exchanges: Long HYPERLIQUID (-0.06606% / 1h, -578.7% APR) vs Short BITGET (-0.15750% / 8h, -172.5% APR) | Net Carry APR: +406.2% | Min 24h liquidity: $2.64M | Captured: 2026-12-09 03:00:18 UTC | Delay: 101m. Free Telegram alerts: https://t.me/ArbRadarLive</description>
+      <description>Delayed perpetual funding spread snapshot (112m delay) on APE/USDT. Exchanges: Long HYPERLIQUID (-0.06606% / 1h, -578.7% APR) vs Short BITGET (-0.15750% / 8h, -172.5% APR) | Net Carry APR: +406.2% | Min 24h liquidity: $2.64M | Captured: 2026-12-09 03:00:18 UTC | Delay: 112m. Free Telegram alerts: https://t.me/ArbRadarLive</description>
       <guid isPermaLink="false">arbradar:PERP_FUNDING_ARB:SYM:APE:1796785219</guid>
       <pubDate>Wed, 09 Dec 2026 03:00:18 GMT</pubDate>
       <category>PERP_FUNDING_ARB</category>
@@ -179,7 +179,7 @@
     <item>
       <title>$TRUST/USDT Cross-Exchange Perp Spread +0.612% (BITGET vs BYBIT)</title>
       <link>https://bang1217.github.io/arbradar-live/compare/bitget-vs-bybit/</link>
-      <description>Delayed cross-exchange perpetual spread snapshot (102m delay). Buy BITGET / Sell BYBIT on TRUST/USDT | Executable L1 book spread: +0.612% (Mark spread: 0.60%) | Funding rates: BITGET +0.00500% / 4h (+10.9% APR) vs BYBIT +0.01705% / 4h (+37.4% APR) | Min 24h liquidity: $9.58M | Captured: 2026-12-09 02:59:18 UTC | Delay: 102m. Free Telegram alerts: https://t.me/ArbRadarLive</description>
+      <description>Delayed cross-exchange perpetual spread snapshot (113m delay). Buy BITGET / Sell BYBIT on TRUST/USDT | Executable L1 book spread: +0.612% (Mark spread: 0.60%) | Funding rates: BITGET +0.00500% / 4h (+10.9% APR) vs BYBIT +0.01705% / 4h (+37.4% APR) | Min 24h liquidity: $9.58M | Captured: 2026-12-09 02:59:18 UTC | Delay: 113m. Free Telegram alerts: https://t.me/ArbRadarLive</description>
       <guid isPermaLink="false">arbradar:PERP_CROSS_SPREAD:SYM:TRUST:1796785159</guid>
       <pubDate>Wed, 09 Dec 2026 02:59:18 GMT</pubDate>
       <category>PERP_CROSS_SPREAD</category>
@@ -187,7 +187,7 @@
     <item>
       <title>Polymarket 5m Repricing +31.70 pp — Blackhawks vs. Penguins</title>
       <link>https://bang1217.github.io/arbradar-live/polymarket-case.html</link>
-      <description>Delayed Polymarket CLOB repricing snapshot (105m delay). YES price shifted 0.098 -&gt; 0.414 (+31.70 pp). Top-of-book spread: 0.0010 | Liquidity: $60.4K | 24h volume: $154.7K | Captured: 2026-12-09 02:56:49 UTC | Delay: 105m. Free alerts: https://t.me/ArbRadarLive</description>
+      <description>Delayed Polymarket CLOB repricing snapshot (115m delay). YES price shifted 0.098 -&gt; 0.414 (+31.70 pp). Top-of-book spread: 0.0010 | Liquidity: $60.4K | 24h volume: $154.7K | Captured: 2026-12-09 02:56:49 UTC | Delay: 115m. Free alerts: https://t.me/ArbRadarLive</description>
       <guid isPermaLink="false">arbradar:POLY_5M_SPIKE:POLY_MKT:1365046:1796785010</guid>
       <pubDate>Wed, 09 Dec 2026 02:56:49 GMT</pubDate>
       <category>POLY_5M_SPIKE</category>
@@ -195,7 +195,7 @@
     <item>
       <title>$CP/USDT Extreme Perp Funding -2056.6% APR on BITGET</title>
       <link>https://bang1217.github.io/arbradar-live/</link>
-      <description>Delayed extreme perpetual funding snapshot (106m delay) on BITGET for CP/USDT. Raw funding rate: -0.93910% / 4h | Annualized APR: -2056.6% | 24h liquidity: $2.15M | Captured: 2026-12-09 02:55:18 UTC | Delay: 106m. Free alerts: https://t.me/ArbRadarLive</description>
+      <description>Delayed extreme perpetual funding snapshot (117m delay) on BITGET for CP/USDT. Raw funding rate: -0.93910% / 4h | Annualized APR: -2056.6% | 24h liquidity: $2.15M | Captured: 2026-12-09 02:55:18 UTC | Delay: 117m. Free alerts: https://t.me/ArbRadarLive</description>
       <guid isPermaLink="false">arbradar:PERP_EXTREME_FUNDING:SYM:CP:1796784919</guid>
       <pubDate>Wed, 09 Dec 2026 02:55:18 GMT</pubDate>
       <category>PERP_EXTREME_FUNDING</category>
@@ -203,7 +203,7 @@
     <item>
       <title>Polymarket 5m Repricing +9.00 pp — Spurs vs. Grizzlies — Spread -9.5</title>
       <link>https://bang1217.github.io/arbradar-live/polymarket-case.html</link>
-      <description>Delayed Polymarket CLOB repricing snapshot (110m delay). YES price shifted 0.505 -&gt; 0.595 (+9.00 pp). Top-of-book spread: 0.0100 | Liquidity: $51.9K | 24h volume: $156.2K | Captured: 2026-12-09 02:51:49 UTC | Delay: 110m. Free alerts: https://t.me/ArbRadarLive</description>
+      <description>Delayed Polymarket CLOB repricing snapshot (120m delay). YES price shifted 0.505 -&gt; 0.595 (+9.00 pp). Top-of-book spread: 0.0100 | Liquidity: $51.9K | 24h volume: $156.2K | Captured: 2026-12-09 02:51:49 UTC | Delay: 120m. Free alerts: https://t.me/ArbRadarLive</description>
       <guid isPermaLink="false">arbradar:POLY_5M_SPIKE:POLY_MKT:1515630:1796784709</guid>
       <pubDate>Wed, 09 Dec 2026 02:51:49 GMT</pubDate>
       <category>POLY_5M_SPIKE</category>
@@ -211,7 +211,7 @@
     <item>
       <title>Polymarket 5m Repricing +11.00 pp — Counter-Strike: Overtake vs Marsborne (BO3) - ESL Challenger League North America Cup #4 Playoffs — Match Winner</title>
       <link>https://bang1217.github.io/arbradar-live/polymarket-case.html</link>
-      <description>Delayed Polymarket CLOB repricing snapshot (125m delay). YES price shifted 0.285 -&gt; 0.395 (+11.00 pp). Top-of-book spread: 0.0100 | Liquidity: $48.1K | 24h volume: $55.8K | Captured: 2026-12-09 02:36:48 UTC | Delay: 125m. Free alerts: https://t.me/ArbRadarLive</description>
+      <description>Delayed Polymarket CLOB repricing snapshot (135m delay). YES price shifted 0.285 -&gt; 0.395 (+11.00 pp). Top-of-book spread: 0.0100 | Liquidity: $48.1K | 24h volume: $55.8K | Captured: 2026-12-09 02:36:48 UTC | Delay: 135m. Free alerts: https://t.me/ArbRadarLive</description>
       <guid isPermaLink="false">arbradar:POLY_5M_SPIKE:POLY_MKT:1526733:1796783809</guid>
       <pubDate>Wed, 09 Dec 2026 02:36:48 GMT</pubDate>
       <category>POLY_5M_SPIKE</category>
@@ -219,7 +219,7 @@
     <item>
       <title>$EVAA/USDT +150.2% Net Carry APR (Long BYBIT / Short BITGET)</title>
       <link>https://bang1217.github.io/arbradar-live/compare/bitget-vs-bybit/</link>
-      <description>Delayed perpetual funding spread snapshot (126m delay) on EVAA/USDT. Exchanges: Long BYBIT (+0.06253% / 4h, +136.9% APR) vs Short BITGET (+0.13110% / 4h, +287.1% APR) | Net Carry APR: +150.2% | Min 24h liquidity: $4.83M | Captured: 2026-12-09 02:35:18 UTC | Delay: 126m. Free Telegram alerts: https://t.me/ArbRadarLive</description>
+      <description>Delayed perpetual funding spread snapshot (137m delay) on EVAA/USDT. Exchanges: Long BYBIT (+0.06253% / 4h, +136.9% APR) vs Short BITGET (+0.13110% / 4h, +287.1% APR) | Net Carry APR: +150.2% | Min 24h liquidity: $4.83M | Captured: 2026-12-09 02:35:18 UTC | Delay: 137m. Free Telegram alerts: https://t.me/ArbRadarLive</description>
       <guid isPermaLink="false">arbradar:PERP_FUNDING_ARB:SYM:EVAA:1796783718</guid>
       <pubDate>Wed, 09 Dec 2026 02:35:18 GMT</pubDate>
       <category>PERP_FUNDING_ARB</category>
@@ -227,7 +227,7 @@
     <item>
       <title>$ZETA/USDT +6167.4% Net Carry APR (Long BYBIT / Short HYPERLIQUID)</title>
       <link>https://bang1217.github.io/arbradar-live/</link>
-      <description>Delayed perpetual funding spread snapshot (131m delay) on ZETA/USDT. Exchanges: Long BYBIT (-0.83514% / 1h, -7315.8% APR) vs Short HYPERLIQUID (-0.13110% / 1h, -1148.4% APR) | Net Carry APR: +6167.4% | Min 24h liquidity: $6.48M | Captured: 2026-12-09 02:31:03 UTC | Delay: 131m. Free Telegram alerts: https://t.me/ArbRadarLive</description>
+      <description>Delayed perpetual funding spread snapshot (141m delay) on ZETA/USDT. Exchanges: Long BYBIT (-0.83514% / 1h, -7315.8% APR) vs Short HYPERLIQUID (-0.13110% / 1h, -1148.4% APR) | Net Carry APR: +6167.4% | Min 24h liquidity: $6.48M | Captured: 2026-12-09 02:31:03 UTC | Delay: 141m. Free Telegram alerts: https://t.me/ArbRadarLive</description>
       <guid isPermaLink="false">arbradar:PERP_FUNDING_ARB:SYM:ZETA:1796783464</guid>
       <pubDate>Wed, 09 Dec 2026 02:31:03 GMT</pubDate>
       <category>PERP_FUNDING_ARB</category>
@@ -235,7 +235,7 @@
     <item>
       <title>$NMR/USDT +284.5% Net Carry APR (Long BYBIT / Short BITGET)</title>
       <link>https://bang1217.github.io/arbradar-live/compare/bitget-vs-bybit/</link>
-      <description>Delayed perpetual funding spread snapshot (131m delay) on NMR/USDT. Exchanges: Long BYBIT (-0.50000% / 1h, -4380.0% APR) vs Short BITGET (-1.87010% / 4h, -4095.5% APR) | Net Carry APR: +284.5% | Min 24h liquidity: $11.16M | Captured: 2026-12-09 02:30:33 UTC | Delay: 131m. Free Telegram alerts: https://t.me/ArbRadarLive</description>
+      <description>Delayed perpetual funding spread snapshot (141m delay) on NMR/USDT. Exchanges: Long BYBIT (-0.50000% / 1h, -4380.0% APR) vs Short BITGET (-1.87010% / 4h, -4095.5% APR) | Net Carry APR: +284.5% | Min 24h liquidity: $11.16M | Captured: 2026-12-09 02:30:33 UTC | Delay: 141m. Free Telegram alerts: https://t.me/ArbRadarLive</description>
       <guid isPermaLink="false">arbradar:PERP_FUNDING_ARB:SYM:NMR:1796783433</guid>
       <pubDate>Wed, 09 Dec 2026 02:30:33 GMT</pubDate>
       <category>PERP_FUNDING_ARB</category>
@@ -243,7 +243,7 @@
     <item>
       <title>$FET/USDT Cross-Exchange Perp Spread +0.369% (BYBIT vs BITGET)</title>
       <link>https://bang1217.github.io/arbradar-live/compare/bitget-vs-bybit/</link>
-      <description>Delayed cross-exchange perpetual spread snapshot (131m delay). Buy BYBIT / Sell BITGET on FET/USDT | Executable L1 book spread: +0.369% (Mark spread: 0.25%) | Funding rates: BYBIT -0.01843% / 4h (-40.4% APR) vs BITGET -0.10650% / 8h (-116.6% APR) | Min 24h liquidity: $2.04M | Captured: 2026-12-09 02:30:33 UTC | Delay: 131m. Free Telegram alerts: https://t.me/ArbRadarLive</description>
+      <description>Delayed cross-exchange perpetual spread snapshot (141m delay). Buy BYBIT / Sell BITGET on FET/USDT | Executable L1 book spread: +0.369% (Mark spread: 0.25%) | Funding rates: BYBIT -0.01843% / 4h (-40.4% APR) vs BITGET -0.10650% / 8h (-116.6% APR) | Min 24h liquidity: $2.04M | Captured: 2026-12-09 02:30:33 UTC | Delay: 141m. Free Telegram alerts: https://t.me/ArbRadarLive</description>
       <guid isPermaLink="false">arbradar:PERP_CROSS_SPREAD:SYM:FET:1796783433</guid>
       <pubDate>Wed, 09 Dec 2026 02:30:33 GMT</pubDate>
       <category>PERP_CROSS_SPREAD</category>
